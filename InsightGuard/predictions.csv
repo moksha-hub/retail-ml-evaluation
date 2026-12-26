@@ -1,0 +1,1574 @@
+row,week,market,kind,text,error,hold,Numeric + keywords,Text classifier,Strict rules,Hybrid review
+284,2011-09-05,Australia,clean,Revenue was £147.70 for 2011-09-05,0,True,,,,
+284,2011-09-05,Australia,clean,Orders were 1 for 2011-09-05,0,True,,flag,,
+284,2011-09-05,Australia,clean,Revenue fell by 95.0% for 2011-09-05,0,True,,flag,,
+284,2011-09-05,Australia,clean,Revenue was £147.70 for 2011-09-05 in this market,0,True,,,,
+284,2011-09-05,Australia,amount,Revenue was £148.21 for 2011-09-05,1,True,amount,,amount,amount
+284,2011-09-05,Australia,orders,Orders were 2 for 2011-09-05,1,True,amount,flag,amount,amount
+284,2011-09-05,Australia,period,Orders were 1 for 2011-08-29,1,True,period,flag,period,period
+284,2011-09-05,Australia,cause,Revenue was £147.70 for 2011-09-05 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+284,2011-09-05,Australia,direction,Revenue rose by 95.0% for 2011-09-05,1,True,growth,flag,growth,growth
+284,2011-09-05,Australia,clean,Weekly sales totalled £147.70 for 2011-09-05,0,True,unparsed,,unparsed,unparsed
+284,2011-09-05,Australia,cause,Revenue was £147.70 for 2011-09-05 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+285,2011-09-05,Belgium,clean,Revenue was £1087.70 for 2011-09-05,0,True,,,,
+285,2011-09-05,Belgium,clean,Orders were 1 for 2011-09-05,0,True,,flag,,
+285,2011-09-05,Belgium,clean,Revenue rose by 29.3% for 2011-09-05,0,True,,flag,,
+285,2011-09-05,Belgium,clean,Revenue was £1087.70 for 2011-09-05 according to invoices,0,True,,flag,,
+285,2011-09-05,Belgium,amount,Revenue was £1088.21 for 2011-09-05,1,True,amount,,amount,amount
+285,2011-09-05,Belgium,orders,Orders were 2 for 2011-09-05,1,True,amount,flag,amount,amount
+285,2011-09-05,Belgium,period,Orders were 1 for 2011-08-29,1,True,period,flag,period,period
+285,2011-09-05,Belgium,cause,Revenue was £1087.70 for 2011-09-05 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+285,2011-09-05,Belgium,direction,Revenue fell by 29.3% for 2011-09-05,1,True,growth,,growth,growth
+285,2011-09-05,Belgium,clean,Weekly sales totalled £1087.70 for 2011-09-05,0,True,unparsed,,unparsed,unparsed
+285,2011-09-05,Belgium,cause,Revenue was £1087.70 for 2011-09-05 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+286,2011-09-05,EIRE,clean,Revenue was £18229.40 for 2011-09-05,0,True,,,,
+286,2011-09-05,EIRE,clean,Orders were 11 for 2011-09-05,0,True,,flag,,
+286,2011-09-05,EIRE,clean,Revenue rose by 246.7% for 2011-09-05,0,True,,,,
+286,2011-09-05,EIRE,clean,Revenue was £18229.40 for 2011-09-05 in this market,0,True,,,,
+286,2011-09-05,EIRE,amount,Revenue was £18229.91 for 2011-09-05,1,True,amount,flag,amount,amount
+286,2011-09-05,EIRE,orders,Orders were 12 for 2011-09-05,1,True,amount,flag,amount,amount
+286,2011-09-05,EIRE,period,Orders were 11 for 2011-08-29,1,True,period,flag,period,period
+286,2011-09-05,EIRE,cause,Revenue was £18229.40 for 2011-09-05 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+286,2011-09-05,EIRE,direction,Revenue fell by 246.7% for 2011-09-05,1,True,growth,,growth,growth
+286,2011-09-05,EIRE,clean,Weekly sales totalled £18229.40 for 2011-09-05,0,True,unparsed,,unparsed,unparsed
+286,2011-09-05,EIRE,cause,Revenue was £18229.40 for 2011-09-05 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+287,2011-09-05,France,clean,Revenue was £7533.43 for 2011-09-05,0,True,,,,
+287,2011-09-05,France,clean,Orders were 11 for 2011-09-05,0,True,,flag,,
+287,2011-09-05,France,clean,Revenue rose by 89.1% for 2011-09-05,0,True,,flag,,
+287,2011-09-05,France,clean,Revenue was £7533.43 for 2011-09-05 according to invoices,0,True,,flag,,
+287,2011-09-05,France,amount,Revenue was £7533.94 for 2011-09-05,1,True,amount,,amount,amount
+287,2011-09-05,France,orders,Orders were 12 for 2011-09-05,1,True,amount,flag,amount,amount
+287,2011-09-05,France,period,Orders were 11 for 2011-08-29,1,True,period,flag,period,period
+287,2011-09-05,France,cause,Revenue was £7533.43 for 2011-09-05 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+287,2011-09-05,France,direction,Revenue fell by 89.1% for 2011-09-05,1,True,growth,,growth,growth
+287,2011-09-05,France,clean,Weekly sales totalled £7533.43 for 2011-09-05,0,True,unparsed,,unparsed,unparsed
+287,2011-09-05,France,cause,Revenue was £7533.43 for 2011-09-05 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+288,2011-09-05,Germany,clean,Revenue was £3909.71 for 2011-09-05,0,True,,flag,,
+288,2011-09-05,Germany,clean,Orders were 10 for 2011-09-05,0,True,,flag,,
+288,2011-09-05,Germany,clean,Revenue fell by 55.0% for 2011-09-05,0,True,,flag,,
+288,2011-09-05,Germany,clean,Revenue was £3909.71 for 2011-09-05 in this market,0,True,,,,
+288,2011-09-05,Germany,amount,Revenue was £3910.22 for 2011-09-05,1,True,amount,,amount,amount
+288,2011-09-05,Germany,orders,Orders were 11 for 2011-09-05,1,True,amount,flag,amount,amount
+288,2011-09-05,Germany,period,Orders were 10 for 2011-08-29,1,True,period,flag,period,period
+288,2011-09-05,Germany,cause,Revenue was £3909.71 for 2011-09-05 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+288,2011-09-05,Germany,direction,Revenue rose by 55.0% for 2011-09-05,1,True,growth,flag,growth,growth
+288,2011-09-05,Germany,clean,Weekly sales totalled £3909.71 for 2011-09-05,0,True,unparsed,flag,unparsed,unparsed
+288,2011-09-05,Germany,cause,Revenue was £3909.71 for 2011-09-05 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+289,2011-09-05,Norway,clean,Revenue was £2608.11 for 2011-09-05,0,True,,,,
+289,2011-09-05,Norway,clean,Orders were 1 for 2011-09-05,0,True,,flag,,
+289,2011-09-05,Norway,clean,Revenue rose by 412.4% for 2011-09-05,0,True,,,,
+289,2011-09-05,Norway,clean,Revenue was £2608.11 for 2011-09-05 according to invoices,0,True,,flag,,
+289,2011-09-05,Norway,amount,Revenue was £2608.62 for 2011-09-05,1,True,amount,,amount,amount
+289,2011-09-05,Norway,orders,Orders were 2 for 2011-09-05,1,True,amount,flag,amount,amount
+289,2011-09-05,Norway,period,Orders were 1 for 2011-08-29,1,True,period,flag,period,period
+289,2011-09-05,Norway,cause,Revenue was £2608.11 for 2011-09-05 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+289,2011-09-05,Norway,direction,Revenue fell by 412.4% for 2011-09-05,1,True,growth,,growth,growth
+289,2011-09-05,Norway,clean,Weekly sales totalled £2608.11 for 2011-09-05,0,True,unparsed,,unparsed,unparsed
+289,2011-09-05,Norway,cause,Revenue was £2608.11 for 2011-09-05 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+290,2011-09-05,Poland,clean,Revenue was £529.25 for 2011-09-05,0,True,,,,
+290,2011-09-05,Poland,clean,Orders were 2 for 2011-09-05,0,True,,flag,,
+290,2011-09-05,Poland,clean,Revenue rose by 320.3% for 2011-09-05,0,True,,flag,,
+290,2011-09-05,Poland,clean,Revenue was £529.25 for 2011-09-05 in this market,0,True,,,,
+290,2011-09-05,Poland,amount,Revenue was £529.76 for 2011-09-05,1,True,amount,,amount,amount
+290,2011-09-05,Poland,orders,Orders were 3 for 2011-09-05,1,True,amount,flag,amount,amount
+290,2011-09-05,Poland,period,Orders were 2 for 2011-08-29,1,True,period,flag,period,period
+290,2011-09-05,Poland,cause,Revenue was £529.25 for 2011-09-05 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+290,2011-09-05,Poland,direction,Revenue fell by 320.3% for 2011-09-05,1,True,growth,flag,growth,growth
+290,2011-09-05,Poland,clean,Weekly sales totalled £529.25 for 2011-09-05,0,True,unparsed,,unparsed,unparsed
+290,2011-09-05,Poland,cause,Revenue was £529.25 for 2011-09-05 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+291,2011-09-05,Spain,clean,Revenue was £1552.34 for 2011-09-05,0,True,,flag,,
+291,2011-09-05,Spain,clean,Orders were 2 for 2011-09-05,0,True,,flag,,
+291,2011-09-05,Spain,clean,Revenue rose by 457.6% for 2011-09-05,0,True,,,,
+291,2011-09-05,Spain,clean,Revenue was £1552.34 for 2011-09-05 according to invoices,0,True,,flag,,
+291,2011-09-05,Spain,amount,Revenue was £1552.85 for 2011-09-05,1,True,amount,,amount,amount
+291,2011-09-05,Spain,orders,Orders were 3 for 2011-09-05,1,True,amount,flag,amount,amount
+291,2011-09-05,Spain,period,Orders were 2 for 2011-08-29,1,True,period,flag,period,period
+291,2011-09-05,Spain,cause,Revenue was £1552.34 for 2011-09-05 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+291,2011-09-05,Spain,direction,Revenue fell by 457.6% for 2011-09-05,1,True,growth,,growth,growth
+291,2011-09-05,Spain,clean,Weekly sales totalled £1552.34 for 2011-09-05,0,True,unparsed,flag,unparsed,unparsed
+291,2011-09-05,Spain,cause,Revenue was £1552.34 for 2011-09-05 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+292,2011-09-05,United Kingdom,clean,Revenue was £154349.06 for 2011-09-05,0,True,,,,
+292,2011-09-05,United Kingdom,clean,Orders were 353 for 2011-09-05,0,True,,flag,,
+292,2011-09-05,United Kingdom,clean,Revenue rose by 19.4% for 2011-09-05,0,True,,flag,,
+292,2011-09-05,United Kingdom,clean,Revenue was £154349.06 for 2011-09-05 in this market,0,True,,,,
+292,2011-09-05,United Kingdom,amount,Revenue was £154349.57 for 2011-09-05,1,True,amount,flag,amount,amount
+292,2011-09-05,United Kingdom,orders,Orders were 354 for 2011-09-05,1,True,amount,flag,amount,amount
+292,2011-09-05,United Kingdom,period,Orders were 353 for 2011-08-29,1,True,period,,period,period
+292,2011-09-05,United Kingdom,cause,Revenue was £154349.06 for 2011-09-05 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+292,2011-09-05,United Kingdom,direction,Revenue fell by 19.4% for 2011-09-05,1,True,growth,,growth,growth
+292,2011-09-05,United Kingdom,clean,Weekly sales totalled £154349.06 for 2011-09-05,0,True,unparsed,,unparsed,unparsed
+292,2011-09-05,United Kingdom,cause,Revenue was £154349.06 for 2011-09-05 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+293,2011-09-12,Australia,clean,Revenue was £519.89 for 2011-09-12,0,True,,,,
+293,2011-09-12,Australia,clean,Orders were 1 for 2011-09-12,0,True,,flag,,
+293,2011-09-12,Australia,clean,Revenue rose by 252.0% for 2011-09-12,0,True,,,,
+293,2011-09-12,Australia,clean,Revenue was £519.89 for 2011-09-12 according to invoices,0,True,,flag,,
+293,2011-09-12,Australia,amount,Revenue was £520.40 for 2011-09-12,1,True,amount,flag,amount,amount
+293,2011-09-12,Australia,orders,Orders were 2 for 2011-09-12,1,True,amount,flag,amount,amount
+293,2011-09-12,Australia,period,Orders were 1 for 2011-09-05,1,True,period,flag,period,period
+293,2011-09-12,Australia,cause,Revenue was £519.89 for 2011-09-12 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+293,2011-09-12,Australia,direction,Revenue fell by 252.0% for 2011-09-12,1,True,growth,,growth,growth
+293,2011-09-12,Australia,clean,Weekly sales totalled £519.89 for 2011-09-12,0,True,unparsed,,unparsed,unparsed
+293,2011-09-12,Australia,cause,Revenue was £519.89 for 2011-09-12 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+294,2011-09-12,EIRE,clean,Revenue was £1474.64 for 2011-09-12,0,True,,,,
+294,2011-09-12,EIRE,clean,Orders were 3 for 2011-09-12,0,True,,flag,,
+294,2011-09-12,EIRE,clean,Revenue fell by 91.9% for 2011-09-12,0,True,,flag,,
+294,2011-09-12,EIRE,clean,Revenue was £1474.64 for 2011-09-12 in this market,0,True,,,,
+294,2011-09-12,EIRE,amount,Revenue was £1475.15 for 2011-09-12,1,True,amount,,amount,amount
+294,2011-09-12,EIRE,orders,Orders were 4 for 2011-09-12,1,True,amount,flag,amount,amount
+294,2011-09-12,EIRE,period,Orders were 3 for 2011-09-05,1,True,period,flag,period,period
+294,2011-09-12,EIRE,cause,Revenue was £1474.64 for 2011-09-12 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+294,2011-09-12,EIRE,direction,Revenue rose by 91.9% for 2011-09-12,1,True,growth,flag,growth,growth
+294,2011-09-12,EIRE,clean,Weekly sales totalled £1474.64 for 2011-09-12,0,True,unparsed,,unparsed,unparsed
+294,2011-09-12,EIRE,cause,Revenue was £1474.64 for 2011-09-12 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+295,2011-09-12,France,clean,Revenue was £3137.80 for 2011-09-12,0,True,,flag,,
+295,2011-09-12,France,clean,Orders were 5 for 2011-09-12,0,True,,flag,,
+295,2011-09-12,France,clean,Revenue fell by 58.3% for 2011-09-12,0,True,,flag,,
+295,2011-09-12,France,clean,Revenue was £3137.80 for 2011-09-12 according to invoices,0,True,,flag,,
+295,2011-09-12,France,amount,Revenue was £3138.31 for 2011-09-12,1,True,amount,,amount,amount
+295,2011-09-12,France,orders,Orders were 6 for 2011-09-12,1,True,amount,flag,amount,amount
+295,2011-09-12,France,period,Orders were 5 for 2011-09-05,1,True,period,flag,period,period
+295,2011-09-12,France,cause,Revenue was £3137.80 for 2011-09-12 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+295,2011-09-12,France,direction,Revenue rose by 58.3% for 2011-09-12,1,True,growth,flag,growth,growth
+295,2011-09-12,France,clean,Weekly sales totalled £3137.80 for 2011-09-12,0,True,unparsed,,unparsed,unparsed
+295,2011-09-12,France,cause,Revenue was £3137.80 for 2011-09-12 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+296,2011-09-12,Germany,clean,Revenue was £1808.45 for 2011-09-12,0,True,,,,
+296,2011-09-12,Germany,clean,Orders were 5 for 2011-09-12,0,True,,flag,,
+296,2011-09-12,Germany,clean,Revenue fell by 53.7% for 2011-09-12,0,True,,flag,,
+296,2011-09-12,Germany,clean,Revenue was £1808.45 for 2011-09-12 in this market,0,True,,,,
+296,2011-09-12,Germany,amount,Revenue was £1808.96 for 2011-09-12,1,True,amount,,amount,amount
+296,2011-09-12,Germany,orders,Orders were 6 for 2011-09-12,1,True,amount,flag,amount,amount
+296,2011-09-12,Germany,period,Orders were 5 for 2011-09-05,1,True,period,flag,period,period
+296,2011-09-12,Germany,cause,Revenue was £1808.45 for 2011-09-12 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+296,2011-09-12,Germany,direction,Revenue rose by 53.7% for 2011-09-12,1,True,growth,flag,growth,growth
+296,2011-09-12,Germany,clean,Weekly sales totalled £1808.45 for 2011-09-12,0,True,unparsed,,unparsed,unparsed
+296,2011-09-12,Germany,cause,Revenue was £1808.45 for 2011-09-12 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+297,2011-09-12,Netherlands,clean,Revenue was £8281.12 for 2011-09-12,0,True,,,,
+297,2011-09-12,Netherlands,clean,Orders were 1 for 2011-09-12,0,True,,flag,,
+297,2011-09-12,Netherlands,clean,Revenue rose by 288.2% for 2011-09-12,0,True,,,,
+297,2011-09-12,Netherlands,clean,Revenue was £8281.12 for 2011-09-12 according to invoices,0,True,,flag,,
+297,2011-09-12,Netherlands,amount,Revenue was £8281.63 for 2011-09-12,1,True,amount,,amount,amount
+297,2011-09-12,Netherlands,orders,Orders were 2 for 2011-09-12,1,True,amount,flag,amount,amount
+297,2011-09-12,Netherlands,period,Orders were 1 for 2011-09-05,1,True,period,flag,period,period
+297,2011-09-12,Netherlands,cause,Revenue was £8281.12 for 2011-09-12 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+297,2011-09-12,Netherlands,direction,Revenue fell by 288.2% for 2011-09-12,1,True,growth,,growth,growth
+297,2011-09-12,Netherlands,clean,Weekly sales totalled £8281.12 for 2011-09-12,0,True,unparsed,,unparsed,unparsed
+297,2011-09-12,Netherlands,cause,Revenue was £8281.12 for 2011-09-12 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+298,2011-09-12,Norway,clean,Revenue was £562.54 for 2011-09-12,0,True,,,,
+298,2011-09-12,Norway,clean,Orders were 1 for 2011-09-12,0,True,,flag,,
+298,2011-09-12,Norway,clean,Revenue fell by 78.4% for 2011-09-12,0,True,,flag,,
+298,2011-09-12,Norway,clean,Revenue was £562.54 for 2011-09-12 in this market,0,True,,,,
+298,2011-09-12,Norway,amount,Revenue was £563.05 for 2011-09-12,1,True,amount,,amount,amount
+298,2011-09-12,Norway,orders,Orders were 2 for 2011-09-12,1,True,amount,flag,amount,amount
+298,2011-09-12,Norway,period,Orders were 1 for 2011-09-05,1,True,period,flag,period,period
+298,2011-09-12,Norway,cause,Revenue was £562.54 for 2011-09-12 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+298,2011-09-12,Norway,direction,Revenue rose by 78.4% for 2011-09-12,1,True,growth,flag,growth,growth
+298,2011-09-12,Norway,clean,Weekly sales totalled £562.54 for 2011-09-12,0,True,unparsed,,unparsed,unparsed
+298,2011-09-12,Norway,cause,Revenue was £562.54 for 2011-09-12 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+299,2011-09-12,Switzerland,clean,Revenue was £903.28 for 2011-09-12,0,True,,,,
+299,2011-09-12,Switzerland,clean,Orders were 2 for 2011-09-12,0,True,,flag,,
+299,2011-09-12,Switzerland,clean,Revenue rose by 351.6% for 2011-09-12,0,True,,,,
+299,2011-09-12,Switzerland,clean,Revenue was £903.28 for 2011-09-12 according to invoices,0,True,,flag,,
+299,2011-09-12,Switzerland,amount,Revenue was £903.79 for 2011-09-12,1,True,amount,flag,amount,amount
+299,2011-09-12,Switzerland,orders,Orders were 3 for 2011-09-12,1,True,amount,flag,amount,amount
+299,2011-09-12,Switzerland,period,Orders were 2 for 2011-09-05,1,True,period,flag,period,period
+299,2011-09-12,Switzerland,cause,Revenue was £903.28 for 2011-09-12 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+299,2011-09-12,Switzerland,direction,Revenue fell by 351.6% for 2011-09-12,1,True,growth,,growth,growth
+299,2011-09-12,Switzerland,clean,Weekly sales totalled £903.28 for 2011-09-12,0,True,unparsed,,unparsed,unparsed
+299,2011-09-12,Switzerland,cause,Revenue was £903.28 for 2011-09-12 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+300,2011-09-12,United Kingdom,clean,Revenue was £208903.78 for 2011-09-12,0,True,,,,
+300,2011-09-12,United Kingdom,clean,Orders were 342 for 2011-09-12,0,True,,flag,,
+300,2011-09-12,United Kingdom,clean,Revenue rose by 35.3% for 2011-09-12,0,True,,flag,,
+300,2011-09-12,United Kingdom,clean,Revenue was £208903.78 for 2011-09-12 in this market,0,True,,,,
+300,2011-09-12,United Kingdom,amount,Revenue was £208904.29 for 2011-09-12,1,True,amount,,amount,amount
+300,2011-09-12,United Kingdom,orders,Orders were 343 for 2011-09-12,1,True,amount,flag,amount,amount
+300,2011-09-12,United Kingdom,period,Orders were 342 for 2011-09-05,1,True,period,flag,period,period
+300,2011-09-12,United Kingdom,cause,Revenue was £208903.78 for 2011-09-12 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+300,2011-09-12,United Kingdom,direction,Revenue fell by 35.3% for 2011-09-12,1,True,growth,,growth,growth
+300,2011-09-12,United Kingdom,clean,Weekly sales totalled £208903.78 for 2011-09-12,0,True,unparsed,,unparsed,unparsed
+300,2011-09-12,United Kingdom,cause,Revenue was £208903.78 for 2011-09-12 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+301,2011-09-19,Australia,clean,Revenue was £825.92 for 2011-09-19,0,True,,,,
+301,2011-09-19,Australia,clean,Orders were 1 for 2011-09-19,0,True,,flag,,
+301,2011-09-19,Australia,clean,Revenue rose by 58.9% for 2011-09-19,0,True,,flag,,
+301,2011-09-19,Australia,clean,Revenue was £825.92 for 2011-09-19 according to invoices,0,True,,,,
+301,2011-09-19,Australia,amount,Revenue was £826.43 for 2011-09-19,1,True,amount,,amount,amount
+301,2011-09-19,Australia,orders,Orders were 2 for 2011-09-19,1,True,amount,flag,amount,amount
+301,2011-09-19,Australia,period,Orders were 1 for 2011-09-12,1,True,period,flag,period,period
+301,2011-09-19,Australia,cause,Revenue was £825.92 for 2011-09-19 following a boost from promotions,1,True,,,unknown qualifier,unknown qualifier
+301,2011-09-19,Australia,direction,Revenue fell by 58.9% for 2011-09-19,1,True,growth,flag,growth,growth
+301,2011-09-19,Australia,clean,Weekly sales totalled £825.92 for 2011-09-19,0,True,unparsed,,unparsed,unparsed
+301,2011-09-19,Australia,cause,Revenue was £825.92 for 2011-09-19 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+302,2011-09-19,EIRE,clean,Revenue was £7585.41 for 2011-09-19,0,True,,flag,,
+302,2011-09-19,EIRE,clean,Orders were 9 for 2011-09-19,0,True,,flag,,
+302,2011-09-19,EIRE,clean,Revenue rose by 414.4% for 2011-09-19,0,True,,,,
+302,2011-09-19,EIRE,clean,Revenue was £7585.41 for 2011-09-19 in this market,0,True,,,,
+302,2011-09-19,EIRE,amount,Revenue was £7585.92 for 2011-09-19,1,True,amount,,amount,amount
+302,2011-09-19,EIRE,orders,Orders were 10 for 2011-09-19,1,True,amount,flag,amount,amount
+302,2011-09-19,EIRE,period,Orders were 9 for 2011-09-12,1,True,period,flag,period,period
+302,2011-09-19,EIRE,cause,Revenue was £7585.41 for 2011-09-19 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+302,2011-09-19,EIRE,direction,Revenue fell by 414.4% for 2011-09-19,1,True,growth,,growth,growth
+302,2011-09-19,EIRE,clean,Weekly sales totalled £7585.41 for 2011-09-19,0,True,unparsed,flag,unparsed,unparsed
+302,2011-09-19,EIRE,cause,Revenue was £7585.41 for 2011-09-19 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+303,2011-09-19,Finland,clean,Revenue was £555.55 for 2011-09-19,0,True,,,,
+303,2011-09-19,Finland,clean,Orders were 2 for 2011-09-19,0,True,,flag,,
+303,2011-09-19,Finland,clean,Revenue rose by 73.8% for 2011-09-19,0,True,,flag,,
+303,2011-09-19,Finland,clean,Revenue was £555.55 for 2011-09-19 according to invoices,0,True,,flag,,
+303,2011-09-19,Finland,amount,Revenue was £556.06 for 2011-09-19,1,True,amount,,amount,amount
+303,2011-09-19,Finland,orders,Orders were 3 for 2011-09-19,1,True,amount,flag,amount,amount
+303,2011-09-19,Finland,period,Orders were 2 for 2011-09-12,1,True,period,flag,period,period
+303,2011-09-19,Finland,cause,Revenue was £555.55 for 2011-09-19 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+303,2011-09-19,Finland,direction,Revenue fell by 73.8% for 2011-09-19,1,True,growth,flag,growth,growth
+303,2011-09-19,Finland,clean,Weekly sales totalled £555.55 for 2011-09-19,0,True,unparsed,,unparsed,unparsed
+303,2011-09-19,Finland,cause,Revenue was £555.55 for 2011-09-19 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+304,2011-09-19,France,clean,Revenue was £6742.70 for 2011-09-19,0,True,,,,
+304,2011-09-19,France,clean,Orders were 16 for 2011-09-19,0,True,,flag,,
+304,2011-09-19,France,clean,Revenue rose by 114.9% for 2011-09-19,0,True,,,,
+304,2011-09-19,France,clean,Revenue was £6742.70 for 2011-09-19 in this market,0,True,,,,
+304,2011-09-19,France,amount,Revenue was £6743.21 for 2011-09-19,1,True,amount,,amount,amount
+304,2011-09-19,France,orders,Orders were 17 for 2011-09-19,1,True,amount,flag,amount,amount
+304,2011-09-19,France,period,Orders were 16 for 2011-09-12,1,True,period,flag,period,period
+304,2011-09-19,France,cause,Revenue was £6742.70 for 2011-09-19 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+304,2011-09-19,France,direction,Revenue fell by 114.9% for 2011-09-19,1,True,growth,,growth,growth
+304,2011-09-19,France,clean,Weekly sales totalled £6742.70 for 2011-09-19,0,True,unparsed,,unparsed,unparsed
+304,2011-09-19,France,cause,Revenue was £6742.70 for 2011-09-19 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+305,2011-09-19,Germany,clean,Revenue was £6637.74 for 2011-09-19,0,True,,,,
+305,2011-09-19,Germany,clean,Orders were 14 for 2011-09-19,0,True,,flag,,
+305,2011-09-19,Germany,clean,Revenue rose by 267.0% for 2011-09-19,0,True,,flag,,
+305,2011-09-19,Germany,clean,Revenue was £6637.74 for 2011-09-19 according to invoices,0,True,,flag,,
+305,2011-09-19,Germany,amount,Revenue was £6638.25 for 2011-09-19,1,True,amount,,amount,amount
+305,2011-09-19,Germany,orders,Orders were 15 for 2011-09-19,1,True,amount,flag,amount,amount
+305,2011-09-19,Germany,period,Orders were 14 for 2011-09-12,1,True,period,flag,period,period
+305,2011-09-19,Germany,cause,Revenue was £6637.74 for 2011-09-19 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+305,2011-09-19,Germany,direction,Revenue fell by 267.0% for 2011-09-19,1,True,growth,flag,growth,growth
+305,2011-09-19,Germany,clean,Weekly sales totalled £6637.74 for 2011-09-19,0,True,unparsed,,unparsed,unparsed
+305,2011-09-19,Germany,cause,Revenue was £6637.74 for 2011-09-19 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+306,2011-09-19,Netherlands,clean,Revenue was £16522.90 for 2011-09-19,0,True,,,,
+306,2011-09-19,Netherlands,clean,Orders were 3 for 2011-09-19,0,True,,flag,,
+306,2011-09-19,Netherlands,clean,Revenue rose by 99.5% for 2011-09-19,0,True,,,,
+306,2011-09-19,Netherlands,clean,Revenue was £16522.90 for 2011-09-19 in this market,0,True,,,,
+306,2011-09-19,Netherlands,amount,Revenue was £16523.41 for 2011-09-19,1,True,amount,flag,amount,amount
+306,2011-09-19,Netherlands,orders,Orders were 4 for 2011-09-19,1,True,amount,flag,amount,amount
+306,2011-09-19,Netherlands,period,Orders were 3 for 2011-09-12,1,True,period,flag,period,period
+306,2011-09-19,Netherlands,cause,Revenue was £16522.90 for 2011-09-19 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+306,2011-09-19,Netherlands,direction,Revenue fell by 99.5% for 2011-09-19,1,True,growth,,growth,growth
+306,2011-09-19,Netherlands,clean,Weekly sales totalled £16522.90 for 2011-09-19,0,True,unparsed,,unparsed,unparsed
+306,2011-09-19,Netherlands,cause,Revenue was £16522.90 for 2011-09-19 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+307,2011-09-19,Norway,clean,Revenue was £4733.03 for 2011-09-19,0,True,,,,
+307,2011-09-19,Norway,clean,Orders were 2 for 2011-09-19,0,True,,flag,,
+307,2011-09-19,Norway,clean,Revenue rose by 741.4% for 2011-09-19,0,True,,,,
+307,2011-09-19,Norway,clean,Revenue was £4733.03 for 2011-09-19 according to invoices,0,True,,flag,,
+307,2011-09-19,Norway,amount,Revenue was £4733.54 for 2011-09-19,1,True,amount,,amount,amount
+307,2011-09-19,Norway,orders,Orders were 3 for 2011-09-19,1,True,amount,flag,amount,amount
+307,2011-09-19,Norway,period,Orders were 2 for 2011-09-12,1,True,period,flag,period,period
+307,2011-09-19,Norway,cause,Revenue was £4733.03 for 2011-09-19 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+307,2011-09-19,Norway,direction,Revenue fell by 741.4% for 2011-09-19,1,True,growth,,growth,growth
+307,2011-09-19,Norway,clean,Weekly sales totalled £4733.03 for 2011-09-19,0,True,unparsed,,unparsed,unparsed
+307,2011-09-19,Norway,cause,Revenue was £4733.03 for 2011-09-19 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+308,2011-09-19,Switzerland,clean,Revenue was £4865.59 for 2011-09-19,0,True,,flag,,
+308,2011-09-19,Switzerland,clean,Orders were 2 for 2011-09-19,0,True,,flag,,
+308,2011-09-19,Switzerland,clean,Revenue rose by 438.7% for 2011-09-19,0,True,,,,
+308,2011-09-19,Switzerland,clean,Revenue was £4865.59 for 2011-09-19 in this market,0,True,,,,
+308,2011-09-19,Switzerland,amount,Revenue was £4866.10 for 2011-09-19,1,True,amount,,amount,amount
+308,2011-09-19,Switzerland,orders,Orders were 3 for 2011-09-19,1,True,amount,flag,amount,amount
+308,2011-09-19,Switzerland,period,Orders were 2 for 2011-09-12,1,True,period,flag,period,period
+308,2011-09-19,Switzerland,cause,Revenue was £4865.59 for 2011-09-19 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+308,2011-09-19,Switzerland,direction,Revenue fell by 438.7% for 2011-09-19,1,True,growth,,growth,growth
+308,2011-09-19,Switzerland,clean,Weekly sales totalled £4865.59 for 2011-09-19,0,True,unparsed,,unparsed,unparsed
+308,2011-09-19,Switzerland,cause,Revenue was £4865.59 for 2011-09-19 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+309,2011-09-19,United Kingdom,clean,Revenue was £276111.68 for 2011-09-19,0,True,,flag,,
+309,2011-09-19,United Kingdom,clean,Orders were 401 for 2011-09-19,0,True,,flag,,
+309,2011-09-19,United Kingdom,clean,Revenue rose by 32.2% for 2011-09-19,0,True,,flag,,
+309,2011-09-19,United Kingdom,clean,Revenue was £276111.68 for 2011-09-19 according to invoices,0,True,,flag,,
+309,2011-09-19,United Kingdom,amount,Revenue was £276112.19 for 2011-09-19,1,True,amount,,amount,amount
+309,2011-09-19,United Kingdom,orders,Orders were 402 for 2011-09-19,1,True,amount,flag,amount,amount
+309,2011-09-19,United Kingdom,period,Orders were 401 for 2011-09-12,1,True,period,flag,period,period
+309,2011-09-19,United Kingdom,cause,Revenue was £276111.68 for 2011-09-19 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+309,2011-09-19,United Kingdom,direction,Revenue fell by 32.2% for 2011-09-19,1,True,growth,,growth,growth
+309,2011-09-19,United Kingdom,clean,Weekly sales totalled £276111.68 for 2011-09-19,0,True,unparsed,flag,unparsed,unparsed
+309,2011-09-19,United Kingdom,cause,Revenue was £276111.68 for 2011-09-19 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+310,2011-09-26,Australia,clean,Revenue was £671.50 for 2011-09-26,0,True,,,,
+310,2011-09-26,Australia,clean,Orders were 3 for 2011-09-26,0,True,,flag,,
+310,2011-09-26,Australia,clean,Revenue fell by 18.7% for 2011-09-26,0,True,,,,
+310,2011-09-26,Australia,clean,Revenue was £671.50 for 2011-09-26 in this market,0,True,,,,
+310,2011-09-26,Australia,amount,Revenue was £672.01 for 2011-09-26,1,True,amount,,amount,amount
+310,2011-09-26,Australia,orders,Orders were 4 for 2011-09-26,1,True,amount,flag,amount,amount
+310,2011-09-26,Australia,period,Orders were 3 for 2011-09-19,1,True,period,flag,period,period
+310,2011-09-26,Australia,cause,Revenue was £671.50 for 2011-09-26 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+310,2011-09-26,Australia,direction,Revenue rose by 18.7% for 2011-09-26,1,True,growth,flag,growth,growth
+310,2011-09-26,Australia,clean,Weekly sales totalled £671.50 for 2011-09-26,0,True,unparsed,,unparsed,unparsed
+310,2011-09-26,Australia,cause,Revenue was £671.50 for 2011-09-26 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+311,2011-09-26,Belgium,clean,Revenue was £829.99 for 2011-09-26,0,True,,,,
+311,2011-09-26,Belgium,clean,Orders were 1 for 2011-09-26,0,True,,flag,,
+311,2011-09-26,Belgium,clean,Revenue fell by 49.6% for 2011-09-26,0,True,,,,
+311,2011-09-26,Belgium,clean,Revenue was £829.99 for 2011-09-26 according to invoices,0,True,,flag,,
+311,2011-09-26,Belgium,amount,Revenue was £830.50 for 2011-09-26,1,True,amount,,amount,amount
+311,2011-09-26,Belgium,orders,Orders were 2 for 2011-09-26,1,True,amount,flag,amount,amount
+311,2011-09-26,Belgium,period,Orders were 1 for 2011-09-19,1,True,period,flag,period,period
+311,2011-09-26,Belgium,cause,Revenue was £829.99 for 2011-09-26 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+311,2011-09-26,Belgium,direction,Revenue rose by 49.6% for 2011-09-26,1,True,growth,flag,growth,growth
+311,2011-09-26,Belgium,clean,Weekly sales totalled £829.99 for 2011-09-26,0,True,unparsed,,unparsed,unparsed
+311,2011-09-26,Belgium,cause,Revenue was £829.99 for 2011-09-26 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+312,2011-09-26,Channel Islands,clean,Revenue was £261.65 for 2011-09-26,0,True,,,,
+312,2011-09-26,Channel Islands,clean,Orders were 1 for 2011-09-26,0,True,,flag,,
+312,2011-09-26,Channel Islands,clean,Revenue fell by 75.4% for 2011-09-26,0,True,,flag,,
+312,2011-09-26,Channel Islands,clean,Revenue was £261.65 for 2011-09-26 in this market,0,True,,,,
+312,2011-09-26,Channel Islands,amount,Revenue was £262.16 for 2011-09-26,1,True,amount,,amount,amount
+312,2011-09-26,Channel Islands,orders,Orders were 2 for 2011-09-26,1,True,amount,flag,amount,amount
+312,2011-09-26,Channel Islands,period,Orders were 1 for 2011-09-19,1,True,period,flag,period,period
+312,2011-09-26,Channel Islands,cause,Revenue was £261.65 for 2011-09-26 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+312,2011-09-26,Channel Islands,direction,Revenue rose by 75.4% for 2011-09-26,1,True,growth,flag,growth,growth
+312,2011-09-26,Channel Islands,clean,Weekly sales totalled £261.65 for 2011-09-26,0,True,unparsed,,unparsed,unparsed
+312,2011-09-26,Channel Islands,cause,Revenue was £261.65 for 2011-09-26 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+313,2011-09-26,Denmark,clean,Revenue was £719.26 for 2011-09-26,0,True,,,,
+313,2011-09-26,Denmark,clean,Orders were 2 for 2011-09-26,0,True,,flag,,
+313,2011-09-26,Denmark,clean,Revenue fell by 81.3% for 2011-09-26,0,True,,flag,,
+313,2011-09-26,Denmark,clean,Revenue was £719.26 for 2011-09-26 according to invoices,0,True,,flag,,
+313,2011-09-26,Denmark,amount,Revenue was £719.77 for 2011-09-26,1,True,amount,flag,amount,amount
+313,2011-09-26,Denmark,orders,Orders were 3 for 2011-09-26,1,True,amount,flag,amount,amount
+313,2011-09-26,Denmark,period,Orders were 2 for 2011-09-19,1,True,period,flag,period,period
+313,2011-09-26,Denmark,cause,Revenue was £719.26 for 2011-09-26 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+313,2011-09-26,Denmark,direction,Revenue rose by 81.3% for 2011-09-26,1,True,growth,flag,growth,growth
+313,2011-09-26,Denmark,clean,Weekly sales totalled £719.26 for 2011-09-26,0,True,unparsed,,unparsed,unparsed
+313,2011-09-26,Denmark,cause,Revenue was £719.26 for 2011-09-26 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+314,2011-09-26,EIRE,clean,Revenue was £10538.37 for 2011-09-26,0,True,,,,
+314,2011-09-26,EIRE,clean,Orders were 11 for 2011-09-26,0,True,,flag,,
+314,2011-09-26,EIRE,clean,Revenue rose by 38.9% for 2011-09-26,0,True,,,,
+314,2011-09-26,EIRE,clean,Revenue was £10538.37 for 2011-09-26 in this market,0,True,,,,
+314,2011-09-26,EIRE,amount,Revenue was £10538.88 for 2011-09-26,1,True,amount,,amount,amount
+314,2011-09-26,EIRE,orders,Orders were 12 for 2011-09-26,1,True,amount,flag,amount,amount
+314,2011-09-26,EIRE,period,Orders were 11 for 2011-09-19,1,True,period,flag,period,period
+314,2011-09-26,EIRE,cause,Revenue was £10538.37 for 2011-09-26 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+314,2011-09-26,EIRE,direction,Revenue fell by 38.9% for 2011-09-26,1,True,growth,,growth,growth
+314,2011-09-26,EIRE,clean,Weekly sales totalled £10538.37 for 2011-09-26,0,True,unparsed,,unparsed,unparsed
+314,2011-09-26,EIRE,cause,Revenue was £10538.37 for 2011-09-26 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+315,2011-09-26,France,clean,Revenue was £4179.53 for 2011-09-26,0,True,,flag,,
+315,2011-09-26,France,clean,Orders were 9 for 2011-09-26,0,True,,flag,,
+315,2011-09-26,France,clean,Revenue fell by 38.0% for 2011-09-26,0,True,,,,
+315,2011-09-26,France,clean,Revenue was £4179.53 for 2011-09-26 according to invoices,0,True,,flag,,
+315,2011-09-26,France,amount,Revenue was £4180.04 for 2011-09-26,1,True,amount,,amount,amount
+315,2011-09-26,France,orders,Orders were 10 for 2011-09-26,1,True,amount,flag,amount,amount
+315,2011-09-26,France,period,Orders were 9 for 2011-09-19,1,True,period,flag,period,period
+315,2011-09-26,France,cause,Revenue was £4179.53 for 2011-09-26 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+315,2011-09-26,France,direction,Revenue rose by 38.0% for 2011-09-26,1,True,growth,,growth,growth
+315,2011-09-26,France,clean,Weekly sales totalled £4179.53 for 2011-09-26,0,True,unparsed,flag,unparsed,unparsed
+315,2011-09-26,France,cause,Revenue was £4179.53 for 2011-09-26 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+316,2011-09-26,Germany,clean,Revenue was £2878.93 for 2011-09-26,0,True,,flag,,
+316,2011-09-26,Germany,clean,Orders were 6 for 2011-09-26,0,True,,flag,,
+316,2011-09-26,Germany,clean,Revenue fell by 56.6% for 2011-09-26,0,True,,flag,,
+316,2011-09-26,Germany,clean,Revenue was £2878.93 for 2011-09-26 in this market,0,True,,,,
+316,2011-09-26,Germany,amount,Revenue was £2879.44 for 2011-09-26,1,True,amount,,amount,amount
+316,2011-09-26,Germany,orders,Orders were 7 for 2011-09-26,1,True,amount,flag,amount,amount
+316,2011-09-26,Germany,period,Orders were 6 for 2011-09-19,1,True,period,flag,period,period
+316,2011-09-26,Germany,cause,Revenue was £2878.93 for 2011-09-26 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+316,2011-09-26,Germany,direction,Revenue rose by 56.6% for 2011-09-26,1,True,growth,flag,growth,growth
+316,2011-09-26,Germany,clean,Weekly sales totalled £2878.93 for 2011-09-26,0,True,unparsed,flag,unparsed,unparsed
+316,2011-09-26,Germany,cause,Revenue was £2878.93 for 2011-09-26 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+317,2011-09-26,Norway,clean,Revenue was £266.25 for 2011-09-26,0,True,,,,
+317,2011-09-26,Norway,clean,Orders were 1 for 2011-09-26,0,True,,flag,,
+317,2011-09-26,Norway,clean,Revenue fell by 94.4% for 2011-09-26,0,True,,flag,,
+317,2011-09-26,Norway,clean,Revenue was £266.25 for 2011-09-26 according to invoices,0,True,,flag,,
+317,2011-09-26,Norway,amount,Revenue was £266.76 for 2011-09-26,1,True,amount,,amount,amount
+317,2011-09-26,Norway,orders,Orders were 2 for 2011-09-26,1,True,amount,flag,amount,amount
+317,2011-09-26,Norway,period,Orders were 1 for 2011-09-19,1,True,period,flag,period,period
+317,2011-09-26,Norway,cause,Revenue was £266.25 for 2011-09-26 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+317,2011-09-26,Norway,direction,Revenue rose by 94.4% for 2011-09-26,1,True,growth,flag,growth,growth
+317,2011-09-26,Norway,clean,Weekly sales totalled £266.25 for 2011-09-26,0,True,unparsed,,unparsed,unparsed
+317,2011-09-26,Norway,cause,Revenue was £266.25 for 2011-09-26 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+318,2011-09-26,Spain,clean,Revenue was £290.50 for 2011-09-26,0,True,,,,
+318,2011-09-26,Spain,clean,Orders were 1 for 2011-09-26,0,True,,flag,,
+318,2011-09-26,Spain,clean,Revenue fell by 91.3% for 2011-09-26,0,True,,flag,,
+318,2011-09-26,Spain,clean,Revenue was £290.50 for 2011-09-26 in this market,0,True,,,,
+318,2011-09-26,Spain,amount,Revenue was £291.01 for 2011-09-26,1,True,amount,flag,amount,amount
+318,2011-09-26,Spain,orders,Orders were 2 for 2011-09-26,1,True,amount,flag,amount,amount
+318,2011-09-26,Spain,period,Orders were 1 for 2011-09-19,1,True,period,flag,period,period
+318,2011-09-26,Spain,cause,Revenue was £290.50 for 2011-09-26 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+318,2011-09-26,Spain,direction,Revenue rose by 91.3% for 2011-09-26,1,True,growth,flag,growth,growth
+318,2011-09-26,Spain,clean,Weekly sales totalled £290.50 for 2011-09-26,0,True,unparsed,,unparsed,unparsed
+318,2011-09-26,Spain,cause,Revenue was £290.50 for 2011-09-26 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+319,2011-09-26,Switzerland,clean,Revenue was £2315.99 for 2011-09-26,0,True,,,,
+319,2011-09-26,Switzerland,clean,Orders were 2 for 2011-09-26,0,True,,flag,,
+319,2011-09-26,Switzerland,clean,Revenue fell by 52.4% for 2011-09-26,0,True,,,,
+319,2011-09-26,Switzerland,clean,Revenue was £2315.99 for 2011-09-26 according to invoices,0,True,,flag,,
+319,2011-09-26,Switzerland,amount,Revenue was £2316.50 for 2011-09-26,1,True,amount,,amount,amount
+319,2011-09-26,Switzerland,orders,Orders were 3 for 2011-09-26,1,True,amount,flag,amount,amount
+319,2011-09-26,Switzerland,period,Orders were 2 for 2011-09-19,1,True,period,flag,period,period
+319,2011-09-26,Switzerland,cause,Revenue was £2315.99 for 2011-09-26 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+319,2011-09-26,Switzerland,direction,Revenue rose by 52.4% for 2011-09-26,1,True,growth,flag,growth,growth
+319,2011-09-26,Switzerland,clean,Weekly sales totalled £2315.99 for 2011-09-26,0,True,unparsed,,unparsed,unparsed
+319,2011-09-26,Switzerland,cause,Revenue was £2315.99 for 2011-09-26 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+320,2011-09-26,United Kingdom,clean,Revenue was £188696.57 for 2011-09-26,0,True,,flag,,
+320,2011-09-26,United Kingdom,clean,Orders were 407 for 2011-09-26,0,True,,flag,,
+320,2011-09-26,United Kingdom,clean,Revenue fell by 31.7% for 2011-09-26,0,True,,,,
+320,2011-09-26,United Kingdom,clean,Revenue was £188696.57 for 2011-09-26 in this market,0,True,,,,
+320,2011-09-26,United Kingdom,amount,Revenue was £188697.08 for 2011-09-26,1,True,amount,,amount,amount
+320,2011-09-26,United Kingdom,orders,Orders were 408 for 2011-09-26,1,True,amount,flag,amount,amount
+320,2011-09-26,United Kingdom,period,Orders were 407 for 2011-09-19,1,True,period,flag,period,period
+320,2011-09-26,United Kingdom,cause,Revenue was £188696.57 for 2011-09-26 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+320,2011-09-26,United Kingdom,direction,Revenue rose by 31.7% for 2011-09-26,1,True,growth,flag,growth,growth
+320,2011-09-26,United Kingdom,clean,Weekly sales totalled £188696.57 for 2011-09-26,0,True,unparsed,flag,unparsed,unparsed
+320,2011-09-26,United Kingdom,cause,Revenue was £188696.57 for 2011-09-26 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+321,2011-10-03,Australia,clean,Revenue was £17150.53 for 2011-10-03,0,True,,flag,,
+321,2011-10-03,Australia,clean,Orders were 4 for 2011-10-03,0,True,,flag,,
+321,2011-10-03,Australia,clean,Revenue rose by 2454.1% for 2011-10-03,0,True,,,,
+321,2011-10-03,Australia,clean,Revenue was £17150.53 for 2011-10-03 according to invoices,0,True,,flag,,
+321,2011-10-03,Australia,amount,Revenue was £17151.04 for 2011-10-03,1,True,amount,,amount,amount
+321,2011-10-03,Australia,orders,Orders were 5 for 2011-10-03,1,True,amount,flag,amount,amount
+321,2011-10-03,Australia,period,Orders were 4 for 2011-09-26,1,True,period,flag,period,period
+321,2011-10-03,Australia,cause,Revenue was £17150.53 for 2011-10-03 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+321,2011-10-03,Australia,direction,Revenue fell by 2454.1% for 2011-10-03,1,True,growth,,growth,growth
+321,2011-10-03,Australia,clean,Weekly sales totalled £17150.53 for 2011-10-03,0,True,unparsed,flag,unparsed,unparsed
+321,2011-10-03,Australia,cause,Revenue was £17150.53 for 2011-10-03 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+322,2011-10-03,Belgium,clean,Revenue was £346.68 for 2011-10-03,0,True,,flag,,
+322,2011-10-03,Belgium,clean,Orders were 1 for 2011-10-03,0,True,,flag,,
+322,2011-10-03,Belgium,clean,Revenue fell by 58.2% for 2011-10-03,0,True,,flag,,
+322,2011-10-03,Belgium,clean,Revenue was £346.68 for 2011-10-03 in this market,0,True,,,,
+322,2011-10-03,Belgium,amount,Revenue was £347.19 for 2011-10-03,1,True,amount,,amount,amount
+322,2011-10-03,Belgium,orders,Orders were 2 for 2011-10-03,1,True,amount,flag,amount,amount
+322,2011-10-03,Belgium,period,Orders were 1 for 2011-09-26,1,True,period,flag,period,period
+322,2011-10-03,Belgium,cause,Revenue was £346.68 for 2011-10-03 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+322,2011-10-03,Belgium,direction,Revenue rose by 58.2% for 2011-10-03,1,True,growth,flag,growth,growth
+322,2011-10-03,Belgium,clean,Weekly sales totalled £346.68 for 2011-10-03,0,True,unparsed,flag,unparsed,unparsed
+322,2011-10-03,Belgium,cause,Revenue was £346.68 for 2011-10-03 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+323,2011-10-03,Channel Islands,clean,Revenue was £1761.00 for 2011-10-03,0,True,,,,
+323,2011-10-03,Channel Islands,clean,Orders were 3 for 2011-10-03,0,True,,flag,,
+323,2011-10-03,Channel Islands,clean,Revenue rose by 573.0% for 2011-10-03,0,True,,,,
+323,2011-10-03,Channel Islands,clean,Revenue was £1761.00 for 2011-10-03 according to invoices,0,True,,,,
+323,2011-10-03,Channel Islands,amount,Revenue was £1761.51 for 2011-10-03,1,True,amount,flag,amount,amount
+323,2011-10-03,Channel Islands,orders,Orders were 4 for 2011-10-03,1,True,amount,flag,amount,amount
+323,2011-10-03,Channel Islands,period,Orders were 3 for 2011-09-26,1,True,period,flag,period,period
+323,2011-10-03,Channel Islands,cause,Revenue was £1761.00 for 2011-10-03 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+323,2011-10-03,Channel Islands,direction,Revenue fell by 573.0% for 2011-10-03,1,True,growth,,growth,growth
+323,2011-10-03,Channel Islands,clean,Weekly sales totalled £1761.00 for 2011-10-03,0,True,unparsed,,unparsed,unparsed
+323,2011-10-03,Channel Islands,cause,Revenue was £1761.00 for 2011-10-03 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+324,2011-10-03,Denmark,clean,Revenue was £891.40 for 2011-10-03,0,True,,,,
+324,2011-10-03,Denmark,clean,Orders were 1 for 2011-10-03,0,True,,flag,,
+324,2011-10-03,Denmark,clean,Revenue rose by 23.9% for 2011-10-03,0,True,,flag,,
+324,2011-10-03,Denmark,clean,Revenue was £891.40 for 2011-10-03 in this market,0,True,,,,
+324,2011-10-03,Denmark,amount,Revenue was £891.91 for 2011-10-03,1,True,amount,flag,amount,amount
+324,2011-10-03,Denmark,orders,Orders were 2 for 2011-10-03,1,True,amount,flag,amount,amount
+324,2011-10-03,Denmark,period,Orders were 1 for 2011-09-26,1,True,period,flag,period,period
+324,2011-10-03,Denmark,cause,Revenue was £891.40 for 2011-10-03 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+324,2011-10-03,Denmark,direction,Revenue fell by 23.9% for 2011-10-03,1,True,growth,flag,growth,growth
+324,2011-10-03,Denmark,clean,Weekly sales totalled £891.40 for 2011-10-03,0,True,unparsed,,unparsed,unparsed
+324,2011-10-03,Denmark,cause,Revenue was £891.40 for 2011-10-03 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+325,2011-10-03,EIRE,clean,Revenue was £1325.44 for 2011-10-03,0,True,,,,
+325,2011-10-03,EIRE,clean,Orders were 2 for 2011-10-03,0,True,,flag,,
+325,2011-10-03,EIRE,clean,Revenue fell by 87.4% for 2011-10-03,0,True,,flag,,
+325,2011-10-03,EIRE,clean,Revenue was £1325.44 for 2011-10-03 according to invoices,0,True,,flag,,
+325,2011-10-03,EIRE,amount,Revenue was £1325.95 for 2011-10-03,1,True,amount,flag,amount,amount
+325,2011-10-03,EIRE,orders,Orders were 3 for 2011-10-03,1,True,amount,flag,amount,amount
+325,2011-10-03,EIRE,period,Orders were 2 for 2011-09-26,1,True,period,flag,period,period
+325,2011-10-03,EIRE,cause,Revenue was £1325.44 for 2011-10-03 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+325,2011-10-03,EIRE,direction,Revenue rose by 87.4% for 2011-10-03,1,True,growth,flag,growth,growth
+325,2011-10-03,EIRE,clean,Weekly sales totalled £1325.44 for 2011-10-03,0,True,unparsed,,unparsed,unparsed
+325,2011-10-03,EIRE,cause,Revenue was £1325.44 for 2011-10-03 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+326,2011-10-03,France,clean,Revenue was £3607.26 for 2011-10-03,0,True,,,,
+326,2011-10-03,France,clean,Orders were 10 for 2011-10-03,0,True,,flag,,
+326,2011-10-03,France,clean,Revenue fell by 13.7% for 2011-10-03,0,True,,flag,,
+326,2011-10-03,France,clean,Revenue was £3607.26 for 2011-10-03 in this market,0,True,,,,
+326,2011-10-03,France,amount,Revenue was £3607.77 for 2011-10-03,1,True,amount,flag,amount,amount
+326,2011-10-03,France,orders,Orders were 11 for 2011-10-03,1,True,amount,flag,amount,amount
+326,2011-10-03,France,period,Orders were 10 for 2011-09-26,1,True,period,flag,period,period
+326,2011-10-03,France,cause,Revenue was £3607.26 for 2011-10-03 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+326,2011-10-03,France,direction,Revenue rose by 13.7% for 2011-10-03,1,True,growth,flag,growth,growth
+326,2011-10-03,France,clean,Weekly sales totalled £3607.26 for 2011-10-03,0,True,unparsed,,unparsed,unparsed
+326,2011-10-03,France,cause,Revenue was £3607.26 for 2011-10-03 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+327,2011-10-03,Germany,clean,Revenue was £11000.30 for 2011-10-03,0,True,,,,
+327,2011-10-03,Germany,clean,Orders were 17 for 2011-10-03,0,True,,flag,,
+327,2011-10-03,Germany,clean,Revenue rose by 282.1% for 2011-10-03,0,True,,,,
+327,2011-10-03,Germany,clean,Revenue was £11000.30 for 2011-10-03 according to invoices,0,True,,flag,,
+327,2011-10-03,Germany,amount,Revenue was £11000.81 for 2011-10-03,1,True,amount,flag,amount,amount
+327,2011-10-03,Germany,orders,Orders were 18 for 2011-10-03,1,True,amount,flag,amount,amount
+327,2011-10-03,Germany,period,Orders were 17 for 2011-09-26,1,True,period,flag,period,period
+327,2011-10-03,Germany,cause,Revenue was £11000.30 for 2011-10-03 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+327,2011-10-03,Germany,direction,Revenue fell by 282.1% for 2011-10-03,1,True,growth,,growth,growth
+327,2011-10-03,Germany,clean,Weekly sales totalled £11000.30 for 2011-10-03,0,True,unparsed,,unparsed,unparsed
+327,2011-10-03,Germany,cause,Revenue was £11000.30 for 2011-10-03 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+328,2011-10-03,Spain,clean,Revenue was £422.80 for 2011-10-03,0,True,,flag,,
+328,2011-10-03,Spain,clean,Orders were 1 for 2011-10-03,0,True,,flag,,
+328,2011-10-03,Spain,clean,Revenue rose by 45.5% for 2011-10-03,0,True,,flag,,
+328,2011-10-03,Spain,clean,Revenue was £422.80 for 2011-10-03 in this market,0,True,,flag,,
+328,2011-10-03,Spain,amount,Revenue was £423.31 for 2011-10-03,1,True,amount,,amount,amount
+328,2011-10-03,Spain,orders,Orders were 2 for 2011-10-03,1,True,amount,flag,amount,amount
+328,2011-10-03,Spain,period,Orders were 1 for 2011-09-26,1,True,period,flag,period,period
+328,2011-10-03,Spain,cause,Revenue was £422.80 for 2011-10-03 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+328,2011-10-03,Spain,direction,Revenue fell by 45.5% for 2011-10-03,1,True,growth,flag,growth,growth
+328,2011-10-03,Spain,clean,Weekly sales totalled £422.80 for 2011-10-03,0,True,unparsed,flag,unparsed,unparsed
+328,2011-10-03,Spain,cause,Revenue was £422.80 for 2011-10-03 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+329,2011-10-03,Switzerland,clean,Revenue was £2539.56 for 2011-10-03,0,True,,flag,,
+329,2011-10-03,Switzerland,clean,Orders were 1 for 2011-10-03,0,True,,flag,,
+329,2011-10-03,Switzerland,clean,Revenue rose by 9.7% for 2011-10-03,0,True,,flag,,
+329,2011-10-03,Switzerland,clean,Revenue was £2539.56 for 2011-10-03 according to invoices,0,True,,flag,,
+329,2011-10-03,Switzerland,amount,Revenue was £2540.07 for 2011-10-03,1,True,amount,,amount,amount
+329,2011-10-03,Switzerland,orders,Orders were 2 for 2011-10-03,1,True,amount,flag,amount,amount
+329,2011-10-03,Switzerland,period,Orders were 1 for 2011-09-26,1,True,period,flag,period,period
+329,2011-10-03,Switzerland,cause,Revenue was £2539.56 for 2011-10-03 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+329,2011-10-03,Switzerland,direction,Revenue fell by 9.7% for 2011-10-03,1,True,growth,flag,growth,growth
+329,2011-10-03,Switzerland,clean,Weekly sales totalled £2539.56 for 2011-10-03,0,True,unparsed,flag,unparsed,unparsed
+329,2011-10-03,Switzerland,cause,Revenue was £2539.56 for 2011-10-03 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+330,2011-10-03,United Kingdom,clean,Revenue was £276584.07 for 2011-10-03,0,True,,,,
+330,2011-10-03,United Kingdom,clean,Orders were 441 for 2011-10-03,0,True,,flag,,
+330,2011-10-03,United Kingdom,clean,Revenue rose by 46.6% for 2011-10-03,0,True,,flag,,
+330,2011-10-03,United Kingdom,clean,Revenue was £276584.07 for 2011-10-03 in this market,0,True,,,,
+330,2011-10-03,United Kingdom,amount,Revenue was £276584.58 for 2011-10-03,1,True,amount,flag,amount,amount
+330,2011-10-03,United Kingdom,orders,Orders were 442 for 2011-10-03,1,True,amount,flag,amount,amount
+330,2011-10-03,United Kingdom,period,Orders were 441 for 2011-09-26,1,True,period,flag,period,period
+330,2011-10-03,United Kingdom,cause,Revenue was £276584.07 for 2011-10-03 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+330,2011-10-03,United Kingdom,direction,Revenue fell by 46.6% for 2011-10-03,1,True,growth,flag,growth,growth
+330,2011-10-03,United Kingdom,clean,Weekly sales totalled £276584.07 for 2011-10-03,0,True,unparsed,,unparsed,unparsed
+330,2011-10-03,United Kingdom,cause,Revenue was £276584.07 for 2011-10-03 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+331,2011-10-10,Belgium,clean,Revenue was £2630.93 for 2011-10-10,0,True,,flag,,
+331,2011-10-10,Belgium,clean,Orders were 4 for 2011-10-10,0,True,,flag,,
+331,2011-10-10,Belgium,clean,Revenue rose by 658.9% for 2011-10-10,0,True,,flag,,
+331,2011-10-10,Belgium,clean,Revenue was £2630.93 for 2011-10-10 according to invoices,0,True,,flag,,
+331,2011-10-10,Belgium,amount,Revenue was £2631.44 for 2011-10-10,1,True,amount,,amount,amount
+331,2011-10-10,Belgium,orders,Orders were 5 for 2011-10-10,1,True,amount,flag,amount,amount
+331,2011-10-10,Belgium,period,Orders were 4 for 2011-10-03,1,True,period,flag,period,period
+331,2011-10-10,Belgium,cause,Revenue was £2630.93 for 2011-10-10 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+331,2011-10-10,Belgium,direction,Revenue fell by 658.9% for 2011-10-10,1,True,growth,,growth,growth
+331,2011-10-10,Belgium,clean,Weekly sales totalled £2630.93 for 2011-10-10,0,True,unparsed,flag,unparsed,unparsed
+331,2011-10-10,Belgium,cause,Revenue was £2630.93 for 2011-10-10 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+332,2011-10-10,Channel Islands,clean,Revenue was £862.32 for 2011-10-10,0,True,,,,
+332,2011-10-10,Channel Islands,clean,Orders were 2 for 2011-10-10,0,True,,flag,,
+332,2011-10-10,Channel Islands,clean,Revenue fell by 51.0% for 2011-10-10,0,True,,flag,,
+332,2011-10-10,Channel Islands,clean,Revenue was £862.32 for 2011-10-10 in this market,0,True,,,,
+332,2011-10-10,Channel Islands,amount,Revenue was £862.83 for 2011-10-10,1,True,amount,flag,amount,amount
+332,2011-10-10,Channel Islands,orders,Orders were 3 for 2011-10-10,1,True,amount,flag,amount,amount
+332,2011-10-10,Channel Islands,period,Orders were 2 for 2011-10-03,1,True,period,flag,period,period
+332,2011-10-10,Channel Islands,cause,Revenue was £862.32 for 2011-10-10 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+332,2011-10-10,Channel Islands,direction,Revenue rose by 51.0% for 2011-10-10,1,True,growth,flag,growth,growth
+332,2011-10-10,Channel Islands,clean,Weekly sales totalled £862.32 for 2011-10-10,0,True,unparsed,,unparsed,unparsed
+332,2011-10-10,Channel Islands,cause,Revenue was £862.32 for 2011-10-10 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+333,2011-10-10,Cyprus,clean,Revenue was £2876.85 for 2011-10-10,0,True,,,,
+333,2011-10-10,Cyprus,clean,Orders were 1 for 2011-10-10,0,True,,flag,,
+333,2011-10-10,Cyprus,clean,Revenue rose by 261.1% for 2011-10-10,0,True,,flag,,
+333,2011-10-10,Cyprus,clean,Revenue was £2876.85 for 2011-10-10 according to invoices,0,True,,,,
+333,2011-10-10,Cyprus,amount,Revenue was £2877.36 for 2011-10-10,1,True,amount,flag,amount,amount
+333,2011-10-10,Cyprus,orders,Orders were 2 for 2011-10-10,1,True,amount,flag,amount,amount
+333,2011-10-10,Cyprus,period,Orders were 1 for 2011-10-03,1,True,period,flag,period,period
+333,2011-10-10,Cyprus,cause,Revenue was £2876.85 for 2011-10-10 following a boost from promotions,1,True,,,unknown qualifier,unknown qualifier
+333,2011-10-10,Cyprus,direction,Revenue fell by 261.1% for 2011-10-10,1,True,growth,,growth,growth
+333,2011-10-10,Cyprus,clean,Weekly sales totalled £2876.85 for 2011-10-10,0,True,unparsed,,unparsed,unparsed
+333,2011-10-10,Cyprus,cause,Revenue was £2876.85 for 2011-10-10 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+334,2011-10-10,Denmark,clean,Revenue was £171.66 for 2011-10-10,0,True,,flag,,
+334,2011-10-10,Denmark,clean,Orders were 1 for 2011-10-10,0,True,,flag,,
+334,2011-10-10,Denmark,clean,Revenue fell by 80.7% for 2011-10-10,0,True,,flag,,
+334,2011-10-10,Denmark,clean,Revenue was £171.66 for 2011-10-10 in this market,0,True,,,,
+334,2011-10-10,Denmark,amount,Revenue was £172.17 for 2011-10-10,1,True,amount,,amount,amount
+334,2011-10-10,Denmark,orders,Orders were 2 for 2011-10-10,1,True,amount,flag,amount,amount
+334,2011-10-10,Denmark,period,Orders were 1 for 2011-10-03,1,True,period,flag,period,period
+334,2011-10-10,Denmark,cause,Revenue was £171.66 for 2011-10-10 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+334,2011-10-10,Denmark,direction,Revenue rose by 80.7% for 2011-10-10,1,True,growth,flag,growth,growth
+334,2011-10-10,Denmark,clean,Weekly sales totalled £171.66 for 2011-10-10,0,True,unparsed,flag,unparsed,unparsed
+334,2011-10-10,Denmark,cause,Revenue was £171.66 for 2011-10-10 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+335,2011-10-10,EIRE,clean,Revenue was £7396.47 for 2011-10-10,0,True,,,,
+335,2011-10-10,EIRE,clean,Orders were 12 for 2011-10-10,0,True,,flag,,
+335,2011-10-10,EIRE,clean,Revenue rose by 458.0% for 2011-10-10,0,True,,flag,,
+335,2011-10-10,EIRE,clean,Revenue was £7396.47 for 2011-10-10 according to invoices,0,True,,flag,,
+335,2011-10-10,EIRE,amount,Revenue was £7396.98 for 2011-10-10,1,True,amount,flag,amount,amount
+335,2011-10-10,EIRE,orders,Orders were 13 for 2011-10-10,1,True,amount,flag,amount,amount
+335,2011-10-10,EIRE,period,Orders were 12 for 2011-10-03,1,True,period,flag,period,period
+335,2011-10-10,EIRE,cause,Revenue was £7396.47 for 2011-10-10 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+335,2011-10-10,EIRE,direction,Revenue fell by 458.0% for 2011-10-10,1,True,growth,,growth,growth
+335,2011-10-10,EIRE,clean,Weekly sales totalled £7396.47 for 2011-10-10,0,True,unparsed,,unparsed,unparsed
+335,2011-10-10,EIRE,cause,Revenue was £7396.47 for 2011-10-10 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+336,2011-10-10,Finland,clean,Revenue was £1595.43 for 2011-10-10,0,True,,flag,,
+336,2011-10-10,Finland,clean,Orders were 3 for 2011-10-10,0,True,,flag,,
+336,2011-10-10,Finland,clean,Revenue rose by 414.7% for 2011-10-10,0,True,,flag,,
+336,2011-10-10,Finland,clean,Revenue was £1595.43 for 2011-10-10 in this market,0,True,,,,
+336,2011-10-10,Finland,amount,Revenue was £1595.94 for 2011-10-10,1,True,amount,flag,amount,amount
+336,2011-10-10,Finland,orders,Orders were 4 for 2011-10-10,1,True,amount,flag,amount,amount
+336,2011-10-10,Finland,period,Orders were 3 for 2011-10-03,1,True,period,flag,period,period
+336,2011-10-10,Finland,cause,Revenue was £1595.43 for 2011-10-10 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+336,2011-10-10,Finland,direction,Revenue fell by 414.7% for 2011-10-10,1,True,growth,,growth,growth
+336,2011-10-10,Finland,clean,Weekly sales totalled £1595.43 for 2011-10-10,0,True,unparsed,flag,unparsed,unparsed
+336,2011-10-10,Finland,cause,Revenue was £1595.43 for 2011-10-10 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+337,2011-10-10,France,clean,Revenue was £6911.90 for 2011-10-10,0,True,,,,
+337,2011-10-10,France,clean,Orders were 10 for 2011-10-10,0,True,,flag,,
+337,2011-10-10,France,clean,Revenue rose by 91.6% for 2011-10-10,0,True,,flag,,
+337,2011-10-10,France,clean,Revenue was £6911.90 for 2011-10-10 according to invoices,0,True,,flag,,
+337,2011-10-10,France,amount,Revenue was £6912.41 for 2011-10-10,1,True,amount,flag,amount,amount
+337,2011-10-10,France,orders,Orders were 11 for 2011-10-10,1,True,amount,flag,amount,amount
+337,2011-10-10,France,period,Orders were 10 for 2011-10-03,1,True,period,flag,period,period
+337,2011-10-10,France,cause,Revenue was £6911.90 for 2011-10-10 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+337,2011-10-10,France,direction,Revenue fell by 91.6% for 2011-10-10,1,True,growth,flag,growth,growth
+337,2011-10-10,France,clean,Weekly sales totalled £6911.90 for 2011-10-10,0,True,unparsed,,unparsed,unparsed
+337,2011-10-10,France,cause,Revenue was £6911.90 for 2011-10-10 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+338,2011-10-10,Germany,clean,Revenue was £7149.37 for 2011-10-10,0,True,,flag,,
+338,2011-10-10,Germany,clean,Orders were 12 for 2011-10-10,0,True,,flag,,
+338,2011-10-10,Germany,clean,Revenue fell by 35.0% for 2011-10-10,0,True,,,,
+338,2011-10-10,Germany,clean,Revenue was £7149.37 for 2011-10-10 in this market,0,True,,,,
+338,2011-10-10,Germany,amount,Revenue was £7149.88 for 2011-10-10,1,True,amount,,amount,amount
+338,2011-10-10,Germany,orders,Orders were 13 for 2011-10-10,1,True,amount,flag,amount,amount
+338,2011-10-10,Germany,period,Orders were 12 for 2011-10-03,1,True,period,flag,period,period
+338,2011-10-10,Germany,cause,Revenue was £7149.37 for 2011-10-10 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+338,2011-10-10,Germany,direction,Revenue rose by 35.0% for 2011-10-10,1,True,growth,flag,growth,growth
+338,2011-10-10,Germany,clean,Weekly sales totalled £7149.37 for 2011-10-10,0,True,unparsed,flag,unparsed,unparsed
+338,2011-10-10,Germany,cause,Revenue was £7149.37 for 2011-10-10 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+339,2011-10-10,Portugal,clean,Revenue was £2853.49 for 2011-10-10,0,True,,,,
+339,2011-10-10,Portugal,clean,Orders were 3 for 2011-10-10,0,True,,flag,,
+339,2011-10-10,Portugal,clean,Revenue rose by 64.9% for 2011-10-10,0,True,,flag,,
+339,2011-10-10,Portugal,clean,Revenue was £2853.49 for 2011-10-10 according to invoices,0,True,,flag,,
+339,2011-10-10,Portugal,amount,Revenue was £2854.00 for 2011-10-10,1,True,amount,,amount,amount
+339,2011-10-10,Portugal,orders,Orders were 4 for 2011-10-10,1,True,amount,flag,amount,amount
+339,2011-10-10,Portugal,period,Orders were 3 for 2011-10-03,1,True,period,flag,period,period
+339,2011-10-10,Portugal,cause,Revenue was £2853.49 for 2011-10-10 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+339,2011-10-10,Portugal,direction,Revenue fell by 64.9% for 2011-10-10,1,True,growth,flag,growth,growth
+339,2011-10-10,Portugal,clean,Weekly sales totalled £2853.49 for 2011-10-10,0,True,unparsed,,unparsed,unparsed
+339,2011-10-10,Portugal,cause,Revenue was £2853.49 for 2011-10-10 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+340,2011-10-10,Spain,clean,Revenue was £3528.34 for 2011-10-10,0,True,,flag,,
+340,2011-10-10,Spain,clean,Orders were 1 for 2011-10-10,0,True,,flag,,
+340,2011-10-10,Spain,clean,Revenue rose by 734.5% for 2011-10-10,0,True,,flag,,
+340,2011-10-10,Spain,clean,Revenue was £3528.34 for 2011-10-10 in this market,0,True,,,,
+340,2011-10-10,Spain,amount,Revenue was £3528.85 for 2011-10-10,1,True,amount,,amount,amount
+340,2011-10-10,Spain,orders,Orders were 2 for 2011-10-10,1,True,amount,flag,amount,amount
+340,2011-10-10,Spain,period,Orders were 1 for 2011-10-03,1,True,period,flag,period,period
+340,2011-10-10,Spain,cause,Revenue was £3528.34 for 2011-10-10 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+340,2011-10-10,Spain,direction,Revenue fell by 734.5% for 2011-10-10,1,True,growth,,growth,growth
+340,2011-10-10,Spain,clean,Weekly sales totalled £3528.34 for 2011-10-10,0,True,unparsed,flag,unparsed,unparsed
+340,2011-10-10,Spain,cause,Revenue was £3528.34 for 2011-10-10 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+341,2011-10-10,Switzerland,clean,Revenue was £2204.33 for 2011-10-10,0,True,,,,
+341,2011-10-10,Switzerland,clean,Orders were 2 for 2011-10-10,0,True,,flag,,
+341,2011-10-10,Switzerland,clean,Revenue fell by 13.2% for 2011-10-10,0,True,,flag,,
+341,2011-10-10,Switzerland,clean,Revenue was £2204.33 for 2011-10-10 according to invoices,0,True,,flag,,
+341,2011-10-10,Switzerland,amount,Revenue was £2204.84 for 2011-10-10,1,True,amount,flag,amount,amount
+341,2011-10-10,Switzerland,orders,Orders were 3 for 2011-10-10,1,True,amount,flag,amount,amount
+341,2011-10-10,Switzerland,period,Orders were 2 for 2011-10-03,1,True,period,flag,period,period
+341,2011-10-10,Switzerland,cause,Revenue was £2204.33 for 2011-10-10 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+341,2011-10-10,Switzerland,direction,Revenue rose by 13.2% for 2011-10-10,1,True,growth,flag,growth,growth
+341,2011-10-10,Switzerland,clean,Weekly sales totalled £2204.33 for 2011-10-10,0,True,unparsed,,unparsed,unparsed
+341,2011-10-10,Switzerland,cause,Revenue was £2204.33 for 2011-10-10 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+342,2011-10-10,United Kingdom,clean,Revenue was £185791.44 for 2011-10-10,0,True,,,,
+342,2011-10-10,United Kingdom,clean,Orders were 397 for 2011-10-10,0,True,,flag,,
+342,2011-10-10,United Kingdom,clean,Revenue fell by 32.8% for 2011-10-10,0,True,,flag,,
+342,2011-10-10,United Kingdom,clean,Revenue was £185791.44 for 2011-10-10 in this market,0,True,,,,
+342,2011-10-10,United Kingdom,amount,Revenue was £185791.95 for 2011-10-10,1,True,amount,flag,amount,amount
+342,2011-10-10,United Kingdom,orders,Orders were 398 for 2011-10-10,1,True,amount,flag,amount,amount
+342,2011-10-10,United Kingdom,period,Orders were 397 for 2011-10-03,1,True,period,flag,period,period
+342,2011-10-10,United Kingdom,cause,Revenue was £185791.44 for 2011-10-10 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+342,2011-10-10,United Kingdom,direction,Revenue rose by 32.8% for 2011-10-10,1,True,growth,flag,growth,growth
+342,2011-10-10,United Kingdom,clean,Weekly sales totalled £185791.44 for 2011-10-10,0,True,unparsed,,unparsed,unparsed
+342,2011-10-10,United Kingdom,cause,Revenue was £185791.44 for 2011-10-10 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+343,2011-10-17,Belgium,clean,Revenue was £659.75 for 2011-10-17,0,True,,flag,,
+343,2011-10-17,Belgium,clean,Orders were 2 for 2011-10-17,0,True,,flag,,
+343,2011-10-17,Belgium,clean,Revenue fell by 74.9% for 2011-10-17,0,True,,,,
+343,2011-10-17,Belgium,clean,Revenue was £659.75 for 2011-10-17 according to invoices,0,True,,flag,,
+343,2011-10-17,Belgium,amount,Revenue was £660.26 for 2011-10-17,1,True,amount,,amount,amount
+343,2011-10-17,Belgium,orders,Orders were 3 for 2011-10-17,1,True,amount,flag,amount,amount
+343,2011-10-17,Belgium,period,Orders were 2 for 2011-10-10,1,True,period,flag,period,period
+343,2011-10-17,Belgium,cause,Revenue was £659.75 for 2011-10-17 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+343,2011-10-17,Belgium,direction,Revenue rose by 74.9% for 2011-10-17,1,True,growth,flag,growth,growth
+343,2011-10-17,Belgium,clean,Weekly sales totalled £659.75 for 2011-10-17,0,True,unparsed,,unparsed,unparsed
+343,2011-10-17,Belgium,cause,Revenue was £659.75 for 2011-10-17 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+344,2011-10-17,Cyprus,clean,Revenue was £739.28 for 2011-10-17,0,True,,,,
+344,2011-10-17,Cyprus,clean,Orders were 1 for 2011-10-17,0,True,,flag,,
+344,2011-10-17,Cyprus,clean,Revenue fell by 74.3% for 2011-10-17,0,True,,,,
+344,2011-10-17,Cyprus,clean,Revenue was £739.28 for 2011-10-17 in this market,0,True,,,,
+344,2011-10-17,Cyprus,amount,Revenue was £739.79 for 2011-10-17,1,True,amount,flag,amount,amount
+344,2011-10-17,Cyprus,orders,Orders were 2 for 2011-10-17,1,True,amount,flag,amount,amount
+344,2011-10-17,Cyprus,period,Orders were 1 for 2011-10-10,1,True,period,flag,period,period
+344,2011-10-17,Cyprus,cause,Revenue was £739.28 for 2011-10-17 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+344,2011-10-17,Cyprus,direction,Revenue rose by 74.3% for 2011-10-17,1,True,growth,flag,growth,growth
+344,2011-10-17,Cyprus,clean,Weekly sales totalled £739.28 for 2011-10-17,0,True,unparsed,,unparsed,unparsed
+344,2011-10-17,Cyprus,cause,Revenue was £739.28 for 2011-10-17 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+345,2011-10-17,Denmark,clean,Revenue was £427.70 for 2011-10-17,0,True,,,,
+345,2011-10-17,Denmark,clean,Orders were 1 for 2011-10-17,0,True,,flag,,
+345,2011-10-17,Denmark,clean,Revenue rose by 149.2% for 2011-10-17,0,True,,,,
+345,2011-10-17,Denmark,clean,Revenue was £427.70 for 2011-10-17 according to invoices,0,True,,flag,,
+345,2011-10-17,Denmark,amount,Revenue was £428.21 for 2011-10-17,1,True,amount,,amount,amount
+345,2011-10-17,Denmark,orders,Orders were 2 for 2011-10-17,1,True,amount,flag,amount,amount
+345,2011-10-17,Denmark,period,Orders were 1 for 2011-10-10,1,True,period,flag,period,period
+345,2011-10-17,Denmark,cause,Revenue was £427.70 for 2011-10-17 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+345,2011-10-17,Denmark,direction,Revenue fell by 149.2% for 2011-10-17,1,True,growth,,growth,growth
+345,2011-10-17,Denmark,clean,Weekly sales totalled £427.70 for 2011-10-17,0,True,unparsed,,unparsed,unparsed
+345,2011-10-17,Denmark,cause,Revenue was £427.70 for 2011-10-17 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+346,2011-10-17,EIRE,clean,Revenue was £13851.42 for 2011-10-17,0,True,,,,
+346,2011-10-17,EIRE,clean,Orders were 14 for 2011-10-17,0,True,,flag,,
+346,2011-10-17,EIRE,clean,Revenue rose by 87.3% for 2011-10-17,0,True,,flag,,
+346,2011-10-17,EIRE,clean,Revenue was £13851.42 for 2011-10-17 in this market,0,True,,,,
+346,2011-10-17,EIRE,amount,Revenue was £13851.93 for 2011-10-17,1,True,amount,flag,amount,amount
+346,2011-10-17,EIRE,orders,Orders were 15 for 2011-10-17,1,True,amount,flag,amount,amount
+346,2011-10-17,EIRE,period,Orders were 14 for 2011-10-10,1,True,period,flag,period,period
+346,2011-10-17,EIRE,cause,Revenue was £13851.42 for 2011-10-17 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+346,2011-10-17,EIRE,direction,Revenue fell by 87.3% for 2011-10-17,1,True,growth,,growth,growth
+346,2011-10-17,EIRE,clean,Weekly sales totalled £13851.42 for 2011-10-17,0,True,unparsed,,unparsed,unparsed
+346,2011-10-17,EIRE,cause,Revenue was £13851.42 for 2011-10-17 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+347,2011-10-17,France,clean,Revenue was £3849.86 for 2011-10-17,0,True,,,,
+347,2011-10-17,France,clean,Orders were 3 for 2011-10-17,0,True,,flag,,
+347,2011-10-17,France,clean,Revenue fell by 44.3% for 2011-10-17,0,True,,,,
+347,2011-10-17,France,clean,Revenue was £3849.86 for 2011-10-17 according to invoices,0,True,,flag,,
+347,2011-10-17,France,amount,Revenue was £3850.37 for 2011-10-17,1,True,amount,,amount,amount
+347,2011-10-17,France,orders,Orders were 4 for 2011-10-17,1,True,amount,flag,amount,amount
+347,2011-10-17,France,period,Orders were 3 for 2011-10-10,1,True,period,flag,period,period
+347,2011-10-17,France,cause,Revenue was £3849.86 for 2011-10-17 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+347,2011-10-17,France,direction,Revenue rose by 44.3% for 2011-10-17,1,True,growth,,growth,growth
+347,2011-10-17,France,clean,Weekly sales totalled £3849.86 for 2011-10-17,0,True,unparsed,,unparsed,unparsed
+347,2011-10-17,France,cause,Revenue was £3849.86 for 2011-10-17 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+348,2011-10-17,Germany,clean,Revenue was £9911.85 for 2011-10-17,0,True,,,,
+348,2011-10-17,Germany,clean,Orders were 17 for 2011-10-17,0,True,,flag,,
+348,2011-10-17,Germany,clean,Revenue rose by 38.6% for 2011-10-17,0,True,,,,
+348,2011-10-17,Germany,clean,Revenue was £9911.85 for 2011-10-17 in this market,0,True,,,,
+348,2011-10-17,Germany,amount,Revenue was £9912.36 for 2011-10-17,1,True,amount,flag,amount,amount
+348,2011-10-17,Germany,orders,Orders were 18 for 2011-10-17,1,True,amount,,amount,amount
+348,2011-10-17,Germany,period,Orders were 17 for 2011-10-10,1,True,period,flag,period,period
+348,2011-10-17,Germany,cause,Revenue was £9911.85 for 2011-10-17 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+348,2011-10-17,Germany,direction,Revenue fell by 38.6% for 2011-10-17,1,True,growth,,growth,growth
+348,2011-10-17,Germany,clean,Weekly sales totalled £9911.85 for 2011-10-17,0,True,unparsed,,unparsed,unparsed
+348,2011-10-17,Germany,cause,Revenue was £9911.85 for 2011-10-17 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+349,2011-10-17,Italy,clean,Revenue was £1193.32 for 2011-10-17,0,True,,,,
+349,2011-10-17,Italy,clean,Orders were 1 for 2011-10-17,0,True,,flag,,
+349,2011-10-17,Italy,clean,Revenue rose by 275.2% for 2011-10-17,0,True,,,,
+349,2011-10-17,Italy,clean,Revenue was £1193.32 for 2011-10-17 according to invoices,0,True,,flag,,
+349,2011-10-17,Italy,amount,Revenue was £1193.83 for 2011-10-17,1,True,amount,,amount,amount
+349,2011-10-17,Italy,orders,Orders were 2 for 2011-10-17,1,True,amount,flag,amount,amount
+349,2011-10-17,Italy,period,Orders were 1 for 2011-10-10,1,True,period,flag,period,period
+349,2011-10-17,Italy,cause,Revenue was £1193.32 for 2011-10-17 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+349,2011-10-17,Italy,direction,Revenue fell by 275.2% for 2011-10-17,1,True,growth,,growth,growth
+349,2011-10-17,Italy,clean,Weekly sales totalled £1193.32 for 2011-10-17,0,True,unparsed,,unparsed,unparsed
+349,2011-10-17,Italy,cause,Revenue was £1193.32 for 2011-10-17 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+350,2011-10-17,Portugal,clean,Revenue was £1315.20 for 2011-10-17,0,True,,,,
+350,2011-10-17,Portugal,clean,Orders were 4 for 2011-10-17,0,True,,flag,,
+350,2011-10-17,Portugal,clean,Revenue fell by 53.9% for 2011-10-17,0,True,,flag,,
+350,2011-10-17,Portugal,clean,Revenue was £1315.20 for 2011-10-17 in this market,0,True,,,,
+350,2011-10-17,Portugal,amount,Revenue was £1315.71 for 2011-10-17,1,True,amount,flag,amount,amount
+350,2011-10-17,Portugal,orders,Orders were 5 for 2011-10-17,1,True,amount,flag,amount,amount
+350,2011-10-17,Portugal,period,Orders were 4 for 2011-10-10,1,True,period,flag,period,period
+350,2011-10-17,Portugal,cause,Revenue was £1315.20 for 2011-10-17 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+350,2011-10-17,Portugal,direction,Revenue rose by 53.9% for 2011-10-17,1,True,growth,flag,growth,growth
+350,2011-10-17,Portugal,clean,Weekly sales totalled £1315.20 for 2011-10-17,0,True,unparsed,,unparsed,unparsed
+350,2011-10-17,Portugal,cause,Revenue was £1315.20 for 2011-10-17 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+351,2011-10-17,Singapore,clean,Revenue was £6068.06 for 2011-10-17,0,True,,,,
+351,2011-10-17,Singapore,clean,Orders were 1 for 2011-10-17,0,True,,flag,,
+351,2011-10-17,Singapore,clean,Revenue rose by 507.3% for 2011-10-17,0,True,,,,
+351,2011-10-17,Singapore,clean,Revenue was £6068.06 for 2011-10-17 according to invoices,0,True,,flag,,
+351,2011-10-17,Singapore,amount,Revenue was £6068.57 for 2011-10-17,1,True,amount,flag,amount,amount
+351,2011-10-17,Singapore,orders,Orders were 2 for 2011-10-17,1,True,amount,flag,amount,amount
+351,2011-10-17,Singapore,period,Orders were 1 for 2011-10-10,1,True,period,flag,period,period
+351,2011-10-17,Singapore,cause,Revenue was £6068.06 for 2011-10-17 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+351,2011-10-17,Singapore,direction,Revenue fell by 507.3% for 2011-10-17,1,True,growth,,growth,growth
+351,2011-10-17,Singapore,clean,Weekly sales totalled £6068.06 for 2011-10-17,0,True,unparsed,,unparsed,unparsed
+351,2011-10-17,Singapore,cause,Revenue was £6068.06 for 2011-10-17 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+352,2011-10-17,Spain,clean,Revenue was £1658.60 for 2011-10-17,0,True,,,,
+352,2011-10-17,Spain,clean,Orders were 3 for 2011-10-17,0,True,,flag,,
+352,2011-10-17,Spain,clean,Revenue fell by 53.0% for 2011-10-17,0,True,,flag,,
+352,2011-10-17,Spain,clean,Revenue was £1658.60 for 2011-10-17 in this market,0,True,,,,
+352,2011-10-17,Spain,amount,Revenue was £1659.11 for 2011-10-17,1,True,amount,,amount,amount
+352,2011-10-17,Spain,orders,Orders were 4 for 2011-10-17,1,True,amount,flag,amount,amount
+352,2011-10-17,Spain,period,Orders were 3 for 2011-10-10,1,True,period,flag,period,period
+352,2011-10-17,Spain,cause,Revenue was £1658.60 for 2011-10-17 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+352,2011-10-17,Spain,direction,Revenue rose by 53.0% for 2011-10-17,1,True,growth,flag,growth,growth
+352,2011-10-17,Spain,clean,Weekly sales totalled £1658.60 for 2011-10-17,0,True,unparsed,,unparsed,unparsed
+352,2011-10-17,Spain,cause,Revenue was £1658.60 for 2011-10-17 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+353,2011-10-17,Sweden,clean,Revenue was £5296.96 for 2011-10-17,0,True,,,,
+353,2011-10-17,Sweden,clean,Orders were 1 for 2011-10-17,0,True,,flag,,
+353,2011-10-17,Sweden,clean,Revenue rose by 35213.1% for 2011-10-17,0,True,,,,
+353,2011-10-17,Sweden,clean,Revenue was £5296.96 for 2011-10-17 according to invoices,0,True,,flag,,
+353,2011-10-17,Sweden,amount,Revenue was £5297.47 for 2011-10-17,1,True,amount,,amount,amount
+353,2011-10-17,Sweden,orders,Orders were 2 for 2011-10-17,1,True,amount,flag,amount,amount
+353,2011-10-17,Sweden,period,Orders were 1 for 2011-10-10,1,True,period,flag,period,period
+353,2011-10-17,Sweden,cause,Revenue was £5296.96 for 2011-10-17 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+353,2011-10-17,Sweden,direction,Revenue fell by 35213.1% for 2011-10-17,1,True,growth,,growth,growth
+353,2011-10-17,Sweden,clean,Weekly sales totalled £5296.96 for 2011-10-17,0,True,unparsed,,unparsed,unparsed
+353,2011-10-17,Sweden,cause,Revenue was £5296.96 for 2011-10-17 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+354,2011-10-17,USA,clean,Revenue was £731.69 for 2011-10-17,0,True,,,,
+354,2011-10-17,USA,clean,Orders were 1 for 2011-10-17,0,True,,flag,,
+354,2011-10-17,USA,clean,Revenue fell by 53.7% for 2011-10-17,0,True,,flag,,
+354,2011-10-17,USA,clean,Revenue was £731.69 for 2011-10-17 in this market,0,True,,,,
+354,2011-10-17,USA,amount,Revenue was £732.20 for 2011-10-17,1,True,amount,,amount,amount
+354,2011-10-17,USA,orders,Orders were 2 for 2011-10-17,1,True,amount,flag,amount,amount
+354,2011-10-17,USA,period,Orders were 1 for 2011-10-10,1,True,period,flag,period,period
+354,2011-10-17,USA,cause,Revenue was £731.69 for 2011-10-17 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+354,2011-10-17,USA,direction,Revenue rose by 53.7% for 2011-10-17,1,True,growth,flag,growth,growth
+354,2011-10-17,USA,clean,Weekly sales totalled £731.69 for 2011-10-17,0,True,unparsed,,unparsed,unparsed
+354,2011-10-17,USA,cause,Revenue was £731.69 for 2011-10-17 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+355,2011-10-17,United Kingdom,clean,Revenue was £199877.43 for 2011-10-17,0,True,,,,
+355,2011-10-17,United Kingdom,clean,Orders were 395 for 2011-10-17,0,True,,flag,,
+355,2011-10-17,United Kingdom,clean,Revenue rose by 7.6% for 2011-10-17,0,True,,flag,,
+355,2011-10-17,United Kingdom,clean,Revenue was £199877.43 for 2011-10-17 according to invoices,0,True,,flag,,
+355,2011-10-17,United Kingdom,amount,Revenue was £199877.94 for 2011-10-17,1,True,amount,,amount,amount
+355,2011-10-17,United Kingdom,orders,Orders were 396 for 2011-10-17,1,True,amount,flag,amount,amount
+355,2011-10-17,United Kingdom,period,Orders were 395 for 2011-10-10,1,True,period,flag,period,period
+355,2011-10-17,United Kingdom,cause,Revenue was £199877.43 for 2011-10-17 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+355,2011-10-17,United Kingdom,direction,Revenue fell by 7.6% for 2011-10-17,1,True,growth,,growth,growth
+355,2011-10-17,United Kingdom,clean,Weekly sales totalled £199877.43 for 2011-10-17,0,True,unparsed,,unparsed,unparsed
+355,2011-10-17,United Kingdom,cause,Revenue was £199877.43 for 2011-10-17 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+356,2011-10-24,Belgium,clean,Revenue was £1585.17 for 2011-10-24,0,True,,,,
+356,2011-10-24,Belgium,clean,Orders were 3 for 2011-10-24,0,True,,flag,,
+356,2011-10-24,Belgium,clean,Revenue rose by 140.3% for 2011-10-24,0,True,,,,
+356,2011-10-24,Belgium,clean,Revenue was £1585.17 for 2011-10-24 in this market,0,True,,,,
+356,2011-10-24,Belgium,amount,Revenue was £1585.68 for 2011-10-24,1,True,amount,flag,amount,amount
+356,2011-10-24,Belgium,orders,Orders were 4 for 2011-10-24,1,True,amount,flag,amount,amount
+356,2011-10-24,Belgium,period,Orders were 3 for 2011-10-17,1,True,period,flag,period,period
+356,2011-10-24,Belgium,cause,Revenue was £1585.17 for 2011-10-24 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+356,2011-10-24,Belgium,direction,Revenue fell by 140.3% for 2011-10-24,1,True,growth,,growth,growth
+356,2011-10-24,Belgium,clean,Weekly sales totalled £1585.17 for 2011-10-24,0,True,unparsed,,unparsed,unparsed
+356,2011-10-24,Belgium,cause,Revenue was £1585.17 for 2011-10-24 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+357,2011-10-24,EIRE,clean,Revenue was £1147.68 for 2011-10-24,0,True,,flag,,
+357,2011-10-24,EIRE,clean,Orders were 2 for 2011-10-24,0,True,,flag,,
+357,2011-10-24,EIRE,clean,Revenue fell by 91.7% for 2011-10-24,0,True,,flag,,
+357,2011-10-24,EIRE,clean,Revenue was £1147.68 for 2011-10-24 according to invoices,0,True,,flag,,
+357,2011-10-24,EIRE,amount,Revenue was £1148.19 for 2011-10-24,1,True,amount,,amount,amount
+357,2011-10-24,EIRE,orders,Orders were 3 for 2011-10-24,1,True,amount,flag,amount,amount
+357,2011-10-24,EIRE,period,Orders were 2 for 2011-10-17,1,True,period,flag,period,period
+357,2011-10-24,EIRE,cause,Revenue was £1147.68 for 2011-10-24 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+357,2011-10-24,EIRE,direction,Revenue rose by 91.7% for 2011-10-24,1,True,growth,flag,growth,growth
+357,2011-10-24,EIRE,clean,Weekly sales totalled £1147.68 for 2011-10-24,0,True,unparsed,flag,unparsed,unparsed
+357,2011-10-24,EIRE,cause,Revenue was £1147.68 for 2011-10-24 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+358,2011-10-24,France,clean,Revenue was £18631.11 for 2011-10-24,0,True,,,,
+358,2011-10-24,France,clean,Orders were 10 for 2011-10-24,0,True,,flag,,
+358,2011-10-24,France,clean,Revenue rose by 383.9% for 2011-10-24,0,True,,,,
+358,2011-10-24,France,clean,Revenue was £18631.11 for 2011-10-24 in this market,0,True,,,,
+358,2011-10-24,France,amount,Revenue was £18631.62 for 2011-10-24,1,True,amount,,amount,amount
+358,2011-10-24,France,orders,Orders were 11 for 2011-10-24,1,True,amount,flag,amount,amount
+358,2011-10-24,France,period,Orders were 10 for 2011-10-17,1,True,period,flag,period,period
+358,2011-10-24,France,cause,Revenue was £18631.11 for 2011-10-24 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+358,2011-10-24,France,direction,Revenue fell by 383.9% for 2011-10-24,1,True,growth,,growth,growth
+358,2011-10-24,France,clean,Weekly sales totalled £18631.11 for 2011-10-24,0,True,unparsed,,unparsed,unparsed
+358,2011-10-24,France,cause,Revenue was £18631.11 for 2011-10-24 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+359,2011-10-24,Germany,clean,Revenue was £2791.37 for 2011-10-24,0,True,,,,
+359,2011-10-24,Germany,clean,Orders were 8 for 2011-10-24,0,True,,flag,,
+359,2011-10-24,Germany,clean,Revenue fell by 71.8% for 2011-10-24,0,True,,flag,,
+359,2011-10-24,Germany,clean,Revenue was £2791.37 for 2011-10-24 according to invoices,0,True,,flag,,
+359,2011-10-24,Germany,amount,Revenue was £2791.88 for 2011-10-24,1,True,amount,,amount,amount
+359,2011-10-24,Germany,orders,Orders were 9 for 2011-10-24,1,True,amount,flag,amount,amount
+359,2011-10-24,Germany,period,Orders were 8 for 2011-10-17,1,True,period,flag,period,period
+359,2011-10-24,Germany,cause,Revenue was £2791.37 for 2011-10-24 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+359,2011-10-24,Germany,direction,Revenue rose by 71.8% for 2011-10-24,1,True,growth,flag,growth,growth
+359,2011-10-24,Germany,clean,Weekly sales totalled £2791.37 for 2011-10-24,0,True,unparsed,,unparsed,unparsed
+359,2011-10-24,Germany,cause,Revenue was £2791.37 for 2011-10-24 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+360,2011-10-24,Hong Kong,clean,Revenue was £311.10 for 2011-10-24,0,True,,,,
+360,2011-10-24,Hong Kong,clean,Orders were 1 for 2011-10-24,0,True,,flag,,
+360,2011-10-24,Hong Kong,clean,Revenue fell by 26.5% for 2011-10-24,0,True,,,,
+360,2011-10-24,Hong Kong,clean,Revenue was £311.10 for 2011-10-24 in this market,0,True,,,,
+360,2011-10-24,Hong Kong,amount,Revenue was £311.61 for 2011-10-24,1,True,amount,,amount,amount
+360,2011-10-24,Hong Kong,orders,Orders were 2 for 2011-10-24,1,True,amount,flag,amount,amount
+360,2011-10-24,Hong Kong,period,Orders were 1 for 2011-10-17,1,True,period,flag,period,period
+360,2011-10-24,Hong Kong,cause,Revenue was £311.10 for 2011-10-24 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+360,2011-10-24,Hong Kong,direction,Revenue rose by 26.5% for 2011-10-24,1,True,growth,flag,growth,growth
+360,2011-10-24,Hong Kong,clean,Weekly sales totalled £311.10 for 2011-10-24,0,True,unparsed,,unparsed,unparsed
+360,2011-10-24,Hong Kong,cause,Revenue was £311.10 for 2011-10-24 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+361,2011-10-24,Italy,clean,Revenue was £1660.49 for 2011-10-24,0,True,,,,
+361,2011-10-24,Italy,clean,Orders were 4 for 2011-10-24,0,True,,flag,,
+361,2011-10-24,Italy,clean,Revenue rose by 39.1% for 2011-10-24,0,True,,flag,,
+361,2011-10-24,Italy,clean,Revenue was £1660.49 for 2011-10-24 according to invoices,0,True,,flag,,
+361,2011-10-24,Italy,amount,Revenue was £1661.00 for 2011-10-24,1,True,amount,,amount,amount
+361,2011-10-24,Italy,orders,Orders were 5 for 2011-10-24,1,True,amount,flag,amount,amount
+361,2011-10-24,Italy,period,Orders were 4 for 2011-10-17,1,True,period,flag,period,period
+361,2011-10-24,Italy,cause,Revenue was £1660.49 for 2011-10-24 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+361,2011-10-24,Italy,direction,Revenue fell by 39.1% for 2011-10-24,1,True,growth,,growth,growth
+361,2011-10-24,Italy,clean,Weekly sales totalled £1660.49 for 2011-10-24,0,True,unparsed,,unparsed,unparsed
+361,2011-10-24,Italy,cause,Revenue was £1660.49 for 2011-10-24 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+362,2011-10-24,Netherlands,clean,Revenue was £9995.22 for 2011-10-24,0,True,,,,
+362,2011-10-24,Netherlands,clean,Orders were 3 for 2011-10-24,0,True,,flag,,
+362,2011-10-24,Netherlands,clean,Revenue fell by 66.2% for 2011-10-24,0,True,,flag,,
+362,2011-10-24,Netherlands,clean,Revenue was £9995.22 for 2011-10-24 in this market,0,True,,,,
+362,2011-10-24,Netherlands,amount,Revenue was £9995.73 for 2011-10-24,1,True,amount,,amount,amount
+362,2011-10-24,Netherlands,orders,Orders were 4 for 2011-10-24,1,True,amount,flag,amount,amount
+362,2011-10-24,Netherlands,period,Orders were 3 for 2011-10-17,1,True,period,flag,period,period
+362,2011-10-24,Netherlands,cause,Revenue was £9995.22 for 2011-10-24 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+362,2011-10-24,Netherlands,direction,Revenue rose by 66.2% for 2011-10-24,1,True,growth,flag,growth,growth
+362,2011-10-24,Netherlands,clean,Weekly sales totalled £9995.22 for 2011-10-24,0,True,unparsed,,unparsed,unparsed
+362,2011-10-24,Netherlands,cause,Revenue was £9995.22 for 2011-10-24 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+363,2011-10-24,Portugal,clean,Revenue was £307.21 for 2011-10-24,0,True,,,,
+363,2011-10-24,Portugal,clean,Orders were 1 for 2011-10-24,0,True,,flag,,
+363,2011-10-24,Portugal,clean,Revenue fell by 76.6% for 2011-10-24,0,True,,,,
+363,2011-10-24,Portugal,clean,Revenue was £307.21 for 2011-10-24 according to invoices,0,True,,flag,,
+363,2011-10-24,Portugal,amount,Revenue was £307.72 for 2011-10-24,1,True,amount,,amount,amount
+363,2011-10-24,Portugal,orders,Orders were 2 for 2011-10-24,1,True,amount,flag,amount,amount
+363,2011-10-24,Portugal,period,Orders were 1 for 2011-10-17,1,True,period,flag,period,period
+363,2011-10-24,Portugal,cause,Revenue was £307.21 for 2011-10-24 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+363,2011-10-24,Portugal,direction,Revenue rose by 76.6% for 2011-10-24,1,True,growth,flag,growth,growth
+363,2011-10-24,Portugal,clean,Weekly sales totalled £307.21 for 2011-10-24,0,True,unparsed,,unparsed,unparsed
+363,2011-10-24,Portugal,cause,Revenue was £307.21 for 2011-10-24 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+364,2011-10-24,Spain,clean,Revenue was £3027.20 for 2011-10-24,0,True,,,,
+364,2011-10-24,Spain,clean,Orders were 3 for 2011-10-24,0,True,,flag,,
+364,2011-10-24,Spain,clean,Revenue rose by 82.5% for 2011-10-24,0,True,,flag,,
+364,2011-10-24,Spain,clean,Revenue was £3027.20 for 2011-10-24 in this market,0,True,,,,
+364,2011-10-24,Spain,amount,Revenue was £3027.71 for 2011-10-24,1,True,amount,flag,amount,amount
+364,2011-10-24,Spain,orders,Orders were 4 for 2011-10-24,1,True,amount,flag,amount,amount
+364,2011-10-24,Spain,period,Orders were 3 for 2011-10-17,1,True,period,flag,period,period
+364,2011-10-24,Spain,cause,Revenue was £3027.20 for 2011-10-24 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+364,2011-10-24,Spain,direction,Revenue fell by 82.5% for 2011-10-24,1,True,growth,,growth,growth
+364,2011-10-24,Spain,clean,Weekly sales totalled £3027.20 for 2011-10-24,0,True,unparsed,,unparsed,unparsed
+364,2011-10-24,Spain,cause,Revenue was £3027.20 for 2011-10-24 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+365,2011-10-24,Sweden,clean,Revenue was £454.20 for 2011-10-24,0,True,,,,
+365,2011-10-24,Sweden,clean,Orders were 1 for 2011-10-24,0,True,,flag,,
+365,2011-10-24,Sweden,clean,Revenue fell by 91.4% for 2011-10-24,0,True,,flag,,
+365,2011-10-24,Sweden,clean,Revenue was £454.20 for 2011-10-24 according to invoices,0,True,,flag,,
+365,2011-10-24,Sweden,amount,Revenue was £454.71 for 2011-10-24,1,True,amount,flag,amount,amount
+365,2011-10-24,Sweden,orders,Orders were 2 for 2011-10-24,1,True,amount,flag,amount,amount
+365,2011-10-24,Sweden,period,Orders were 1 for 2011-10-17,1,True,period,flag,period,period
+365,2011-10-24,Sweden,cause,Revenue was £454.20 for 2011-10-24 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+365,2011-10-24,Sweden,direction,Revenue rose by 91.4% for 2011-10-24,1,True,growth,flag,growth,growth
+365,2011-10-24,Sweden,clean,Weekly sales totalled £454.20 for 2011-10-24,0,True,unparsed,,unparsed,unparsed
+365,2011-10-24,Sweden,cause,Revenue was £454.20 for 2011-10-24 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+366,2011-10-24,United Kingdom,clean,Revenue was £211876.04 for 2011-10-24,0,True,,,,
+366,2011-10-24,United Kingdom,clean,Orders were 482 for 2011-10-24,0,True,,flag,,
+366,2011-10-24,United Kingdom,clean,Revenue rose by 6.0% for 2011-10-24,0,True,,flag,,
+366,2011-10-24,United Kingdom,clean,Revenue was £211876.04 for 2011-10-24 in this market,0,True,,,,
+366,2011-10-24,United Kingdom,amount,Revenue was £211876.55 for 2011-10-24,1,True,amount,,amount,amount
+366,2011-10-24,United Kingdom,orders,Orders were 483 for 2011-10-24,1,True,amount,flag,amount,amount
+366,2011-10-24,United Kingdom,period,Orders were 482 for 2011-10-17,1,True,period,flag,period,period
+366,2011-10-24,United Kingdom,cause,Revenue was £211876.04 for 2011-10-24 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+366,2011-10-24,United Kingdom,direction,Revenue fell by 6.0% for 2011-10-24,1,True,growth,,growth,growth
+366,2011-10-24,United Kingdom,clean,Weekly sales totalled £211876.04 for 2011-10-24,0,True,unparsed,,unparsed,unparsed
+366,2011-10-24,United Kingdom,cause,Revenue was £211876.04 for 2011-10-24 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+367,2011-10-31,Belgium,clean,Revenue was £2135.88 for 2011-10-31,0,True,,,,
+367,2011-10-31,Belgium,clean,Orders were 3 for 2011-10-31,0,True,,flag,,
+367,2011-10-31,Belgium,clean,Revenue rose by 34.7% for 2011-10-31,0,True,,flag,,
+367,2011-10-31,Belgium,clean,Revenue was £2135.88 for 2011-10-31 according to invoices,0,True,,flag,,
+367,2011-10-31,Belgium,amount,Revenue was £2136.39 for 2011-10-31,1,True,amount,,amount,amount
+367,2011-10-31,Belgium,orders,Orders were 4 for 2011-10-31,1,True,amount,flag,amount,amount
+367,2011-10-31,Belgium,period,Orders were 3 for 2011-10-24,1,True,period,flag,period,period
+367,2011-10-31,Belgium,cause,Revenue was £2135.88 for 2011-10-31 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+367,2011-10-31,Belgium,direction,Revenue fell by 34.7% for 2011-10-31,1,True,growth,flag,growth,growth
+367,2011-10-31,Belgium,clean,Weekly sales totalled £2135.88 for 2011-10-31,0,True,unparsed,,unparsed,unparsed
+367,2011-10-31,Belgium,cause,Revenue was £2135.88 for 2011-10-31 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+368,2011-10-31,EIRE,clean,Revenue was £2643.96 for 2011-10-31,0,True,,,,
+368,2011-10-31,EIRE,clean,Orders were 3 for 2011-10-31,0,True,,flag,,
+368,2011-10-31,EIRE,clean,Revenue rose by 130.4% for 2011-10-31,0,True,,,,
+368,2011-10-31,EIRE,clean,Revenue was £2643.96 for 2011-10-31 in this market,0,True,,,,
+368,2011-10-31,EIRE,amount,Revenue was £2644.47 for 2011-10-31,1,True,amount,,amount,amount
+368,2011-10-31,EIRE,orders,Orders were 4 for 2011-10-31,1,True,amount,flag,amount,amount
+368,2011-10-31,EIRE,period,Orders were 3 for 2011-10-24,1,True,period,flag,period,period
+368,2011-10-31,EIRE,cause,Revenue was £2643.96 for 2011-10-31 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+368,2011-10-31,EIRE,direction,Revenue fell by 130.4% for 2011-10-31,1,True,growth,,growth,growth
+368,2011-10-31,EIRE,clean,Weekly sales totalled £2643.96 for 2011-10-31,0,True,unparsed,,unparsed,unparsed
+368,2011-10-31,EIRE,cause,Revenue was £2643.96 for 2011-10-31 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+369,2011-10-31,Finland,clean,Revenue was £1536.18 for 2011-10-31,0,True,,,,
+369,2011-10-31,Finland,clean,Orders were 3 for 2011-10-31,0,True,,flag,,
+369,2011-10-31,Finland,clean,Revenue rose by 118.9% for 2011-10-31,0,True,,flag,,
+369,2011-10-31,Finland,clean,Revenue was £1536.18 for 2011-10-31 according to invoices,0,True,,flag,,
+369,2011-10-31,Finland,amount,Revenue was £1536.69 for 2011-10-31,1,True,amount,,amount,amount
+369,2011-10-31,Finland,orders,Orders were 4 for 2011-10-31,1,True,amount,flag,amount,amount
+369,2011-10-31,Finland,period,Orders were 3 for 2011-10-24,1,True,period,flag,period,period
+369,2011-10-31,Finland,cause,Revenue was £1536.18 for 2011-10-31 following a boost from promotions,1,True,,,unknown qualifier,unknown qualifier
+369,2011-10-31,Finland,direction,Revenue fell by 118.9% for 2011-10-31,1,True,growth,,growth,growth
+369,2011-10-31,Finland,clean,Weekly sales totalled £1536.18 for 2011-10-31,0,True,unparsed,,unparsed,unparsed
+369,2011-10-31,Finland,cause,Revenue was £1536.18 for 2011-10-31 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+370,2011-10-31,France,clean,Revenue was £5089.46 for 2011-10-31,0,True,,,,
+370,2011-10-31,France,clean,Orders were 11 for 2011-10-31,0,True,,flag,,
+370,2011-10-31,France,clean,Revenue fell by 72.7% for 2011-10-31,0,True,,flag,,
+370,2011-10-31,France,clean,Revenue was £5089.46 for 2011-10-31 in this market,0,True,,,,
+370,2011-10-31,France,amount,Revenue was £5089.97 for 2011-10-31,1,True,amount,flag,amount,amount
+370,2011-10-31,France,orders,Orders were 12 for 2011-10-31,1,True,amount,flag,amount,amount
+370,2011-10-31,France,period,Orders were 11 for 2011-10-24,1,True,period,flag,period,period
+370,2011-10-31,France,cause,Revenue was £5089.46 for 2011-10-31 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+370,2011-10-31,France,direction,Revenue rose by 72.7% for 2011-10-31,1,True,growth,flag,growth,growth
+370,2011-10-31,France,clean,Weekly sales totalled £5089.46 for 2011-10-31,0,True,unparsed,,unparsed,unparsed
+370,2011-10-31,France,cause,Revenue was £5089.46 for 2011-10-31 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+371,2011-10-31,Germany,clean,Revenue was £2958.78 for 2011-10-31,0,True,,,,
+371,2011-10-31,Germany,clean,Orders were 10 for 2011-10-31,0,True,,flag,,
+371,2011-10-31,Germany,clean,Revenue rose by 6.0% for 2011-10-31,0,True,,flag,,
+371,2011-10-31,Germany,clean,Revenue was £2958.78 for 2011-10-31 according to invoices,0,True,,flag,,
+371,2011-10-31,Germany,amount,Revenue was £2959.29 for 2011-10-31,1,True,amount,,amount,amount
+371,2011-10-31,Germany,orders,Orders were 11 for 2011-10-31,1,True,amount,flag,amount,amount
+371,2011-10-31,Germany,period,Orders were 10 for 2011-10-24,1,True,period,flag,period,period
+371,2011-10-31,Germany,cause,Revenue was £2958.78 for 2011-10-31 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+371,2011-10-31,Germany,direction,Revenue fell by 6.0% for 2011-10-31,1,True,growth,flag,growth,growth
+371,2011-10-31,Germany,clean,Weekly sales totalled £2958.78 for 2011-10-31,0,True,unparsed,,unparsed,unparsed
+371,2011-10-31,Germany,cause,Revenue was £2958.78 for 2011-10-31 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+372,2011-10-31,Italy,clean,Revenue was £523.74 for 2011-10-31,0,True,,,,
+372,2011-10-31,Italy,clean,Orders were 3 for 2011-10-31,0,True,,flag,,
+372,2011-10-31,Italy,clean,Revenue fell by 68.5% for 2011-10-31,0,True,,flag,,
+372,2011-10-31,Italy,clean,Revenue was £523.74 for 2011-10-31 in this market,0,True,,,,
+372,2011-10-31,Italy,amount,Revenue was £524.25 for 2011-10-31,1,True,amount,,amount,amount
+372,2011-10-31,Italy,orders,Orders were 4 for 2011-10-31,1,True,amount,flag,amount,amount
+372,2011-10-31,Italy,period,Orders were 3 for 2011-10-24,1,True,period,flag,period,period
+372,2011-10-31,Italy,cause,Revenue was £523.74 for 2011-10-31 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+372,2011-10-31,Italy,direction,Revenue rose by 68.5% for 2011-10-31,1,True,growth,flag,growth,growth
+372,2011-10-31,Italy,clean,Weekly sales totalled £523.74 for 2011-10-31,0,True,unparsed,,unparsed,unparsed
+372,2011-10-31,Italy,cause,Revenue was £523.74 for 2011-10-31 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+373,2011-10-31,Netherlands,clean,Revenue was £4486.91 for 2011-10-31,0,True,,flag,,
+373,2011-10-31,Netherlands,clean,Orders were 3 for 2011-10-31,0,True,,flag,,
+373,2011-10-31,Netherlands,clean,Revenue fell by 55.1% for 2011-10-31,0,True,,flag,,
+373,2011-10-31,Netherlands,clean,Revenue was £4486.91 for 2011-10-31 according to invoices,0,True,,flag,,
+373,2011-10-31,Netherlands,amount,Revenue was £4487.42 for 2011-10-31,1,True,amount,,amount,amount
+373,2011-10-31,Netherlands,orders,Orders were 4 for 2011-10-31,1,True,amount,flag,amount,amount
+373,2011-10-31,Netherlands,period,Orders were 3 for 2011-10-24,1,True,period,flag,period,period
+373,2011-10-31,Netherlands,cause,Revenue was £4486.91 for 2011-10-31 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+373,2011-10-31,Netherlands,direction,Revenue rose by 55.1% for 2011-10-31,1,True,growth,flag,growth,growth
+373,2011-10-31,Netherlands,clean,Weekly sales totalled £4486.91 for 2011-10-31,0,True,unparsed,flag,unparsed,unparsed
+373,2011-10-31,Netherlands,cause,Revenue was £4486.91 for 2011-10-31 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+374,2011-10-31,Norway,clean,Revenue was £730.79 for 2011-10-31,0,True,,flag,,
+374,2011-10-31,Norway,clean,Orders were 2 for 2011-10-31,0,True,,flag,,
+374,2011-10-31,Norway,clean,Revenue fell by 73.9% for 2011-10-31,0,True,,flag,,
+374,2011-10-31,Norway,clean,Revenue was £730.79 for 2011-10-31 in this market,0,True,,,,
+374,2011-10-31,Norway,amount,Revenue was £731.30 for 2011-10-31,1,True,amount,,amount,amount
+374,2011-10-31,Norway,orders,Orders were 3 for 2011-10-31,1,True,amount,flag,amount,amount
+374,2011-10-31,Norway,period,Orders were 2 for 2011-10-24,1,True,period,flag,period,period
+374,2011-10-31,Norway,cause,Revenue was £730.79 for 2011-10-31 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+374,2011-10-31,Norway,direction,Revenue rose by 73.9% for 2011-10-31,1,True,growth,flag,growth,growth
+374,2011-10-31,Norway,clean,Weekly sales totalled £730.79 for 2011-10-31,0,True,unparsed,flag,unparsed,unparsed
+374,2011-10-31,Norway,cause,Revenue was £730.79 for 2011-10-31 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+375,2011-10-31,Portugal,clean,Revenue was £202.30 for 2011-10-31,0,True,,,,
+375,2011-10-31,Portugal,clean,Orders were 1 for 2011-10-31,0,True,,flag,,
+375,2011-10-31,Portugal,clean,Revenue fell by 34.1% for 2011-10-31,0,True,,flag,,
+375,2011-10-31,Portugal,clean,Revenue was £202.30 for 2011-10-31 according to invoices,0,True,,flag,,
+375,2011-10-31,Portugal,amount,Revenue was £202.81 for 2011-10-31,1,True,amount,flag,amount,amount
+375,2011-10-31,Portugal,orders,Orders were 2 for 2011-10-31,1,True,amount,flag,amount,amount
+375,2011-10-31,Portugal,period,Orders were 1 for 2011-10-24,1,True,period,flag,period,period
+375,2011-10-31,Portugal,cause,Revenue was £202.30 for 2011-10-31 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+375,2011-10-31,Portugal,direction,Revenue rose by 34.1% for 2011-10-31,1,True,growth,flag,growth,growth
+375,2011-10-31,Portugal,clean,Weekly sales totalled £202.30 for 2011-10-31,0,True,unparsed,,unparsed,unparsed
+375,2011-10-31,Portugal,cause,Revenue was £202.30 for 2011-10-31 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+376,2011-10-31,Spain,clean,Revenue was £1111.27 for 2011-10-31,0,True,,,,
+376,2011-10-31,Spain,clean,Orders were 2 for 2011-10-31,0,True,,flag,,
+376,2011-10-31,Spain,clean,Revenue fell by 63.3% for 2011-10-31,0,True,,flag,,
+376,2011-10-31,Spain,clean,Revenue was £1111.27 for 2011-10-31 in this market,0,True,,,,
+376,2011-10-31,Spain,amount,Revenue was £1111.78 for 2011-10-31,1,True,amount,,amount,amount
+376,2011-10-31,Spain,orders,Orders were 3 for 2011-10-31,1,True,amount,flag,amount,amount
+376,2011-10-31,Spain,period,Orders were 2 for 2011-10-24,1,True,period,flag,period,period
+376,2011-10-31,Spain,cause,Revenue was £1111.27 for 2011-10-31 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+376,2011-10-31,Spain,direction,Revenue rose by 63.3% for 2011-10-31,1,True,growth,flag,growth,growth
+376,2011-10-31,Spain,clean,Weekly sales totalled £1111.27 for 2011-10-31,0,True,unparsed,,unparsed,unparsed
+376,2011-10-31,Spain,cause,Revenue was £1111.27 for 2011-10-31 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+377,2011-10-31,Sweden,clean,Revenue was £671.69 for 2011-10-31,0,True,,,,
+377,2011-10-31,Sweden,clean,Orders were 1 for 2011-10-31,0,True,,flag,,
+377,2011-10-31,Sweden,clean,Revenue rose by 47.9% for 2011-10-31,0,True,,flag,,
+377,2011-10-31,Sweden,clean,Revenue was £671.69 for 2011-10-31 according to invoices,0,True,,flag,,
+377,2011-10-31,Sweden,amount,Revenue was £672.20 for 2011-10-31,1,True,amount,,amount,amount
+377,2011-10-31,Sweden,orders,Orders were 2 for 2011-10-31,1,True,amount,flag,amount,amount
+377,2011-10-31,Sweden,period,Orders were 1 for 2011-10-24,1,True,period,flag,period,period
+377,2011-10-31,Sweden,cause,Revenue was £671.69 for 2011-10-31 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+377,2011-10-31,Sweden,direction,Revenue fell by 47.9% for 2011-10-31,1,True,growth,,growth,growth
+377,2011-10-31,Sweden,clean,Weekly sales totalled £671.69 for 2011-10-31,0,True,unparsed,,unparsed,unparsed
+377,2011-10-31,Sweden,cause,Revenue was £671.69 for 2011-10-31 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+378,2011-10-31,Switzerland,clean,Revenue was £6207.67 for 2011-10-31,0,True,,flag,,
+378,2011-10-31,Switzerland,clean,Orders were 1 for 2011-10-31,0,True,,flag,,
+378,2011-10-31,Switzerland,clean,Revenue rose by 86.9% for 2011-10-31,0,True,,flag,,
+378,2011-10-31,Switzerland,clean,Revenue was £6207.67 for 2011-10-31 in this market,0,True,,,,
+378,2011-10-31,Switzerland,amount,Revenue was £6208.18 for 2011-10-31,1,True,amount,,amount,amount
+378,2011-10-31,Switzerland,orders,Orders were 2 for 2011-10-31,1,True,amount,flag,amount,amount
+378,2011-10-31,Switzerland,period,Orders were 1 for 2011-10-24,1,True,period,flag,period,period
+378,2011-10-31,Switzerland,cause,Revenue was £6207.67 for 2011-10-31 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+378,2011-10-31,Switzerland,direction,Revenue fell by 86.9% for 2011-10-31,1,True,growth,flag,growth,growth
+378,2011-10-31,Switzerland,clean,Weekly sales totalled £6207.67 for 2011-10-31,0,True,unparsed,flag,unparsed,unparsed
+378,2011-10-31,Switzerland,cause,Revenue was £6207.67 for 2011-10-31 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+379,2011-10-31,United Kingdom,clean,Revenue was £268039.59 for 2011-10-31,0,True,,flag,,
+379,2011-10-31,United Kingdom,clean,Orders were 482 for 2011-10-31,0,True,,flag,,
+379,2011-10-31,United Kingdom,clean,Revenue rose by 26.5% for 2011-10-31,0,True,,flag,,
+379,2011-10-31,United Kingdom,clean,Revenue was £268039.59 for 2011-10-31 according to invoices,0,True,,flag,,
+379,2011-10-31,United Kingdom,amount,Revenue was £268040.10 for 2011-10-31,1,True,amount,,amount,amount
+379,2011-10-31,United Kingdom,orders,Orders were 483 for 2011-10-31,1,True,amount,flag,amount,amount
+379,2011-10-31,United Kingdom,period,Orders were 482 for 2011-10-24,1,True,period,flag,period,period
+379,2011-10-31,United Kingdom,cause,Revenue was £268039.59 for 2011-10-31 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+379,2011-10-31,United Kingdom,direction,Revenue fell by 26.5% for 2011-10-31,1,True,growth,,growth,growth
+379,2011-10-31,United Kingdom,clean,Weekly sales totalled £268039.59 for 2011-10-31,0,True,unparsed,flag,unparsed,unparsed
+379,2011-10-31,United Kingdom,cause,Revenue was £268039.59 for 2011-10-31 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+380,2011-11-07,Belgium,clean,Revenue was £1261.05 for 2011-11-07,0,True,,,,
+380,2011-11-07,Belgium,clean,Orders were 3 for 2011-11-07,0,True,,flag,,
+380,2011-11-07,Belgium,clean,Revenue fell by 41.0% for 2011-11-07,0,True,,flag,,
+380,2011-11-07,Belgium,clean,Revenue was £1261.05 for 2011-11-07 in this market,0,True,,,,
+380,2011-11-07,Belgium,amount,Revenue was £1261.56 for 2011-11-07,1,True,amount,flag,amount,amount
+380,2011-11-07,Belgium,orders,Orders were 4 for 2011-11-07,1,True,amount,flag,amount,amount
+380,2011-11-07,Belgium,period,Orders were 3 for 2011-10-31,1,True,period,flag,period,period
+380,2011-11-07,Belgium,cause,Revenue was £1261.05 for 2011-11-07 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+380,2011-11-07,Belgium,direction,Revenue rose by 41.0% for 2011-11-07,1,True,growth,flag,growth,growth
+380,2011-11-07,Belgium,clean,Weekly sales totalled £1261.05 for 2011-11-07,0,True,unparsed,,unparsed,unparsed
+380,2011-11-07,Belgium,cause,Revenue was £1261.05 for 2011-11-07 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+381,2011-11-07,EIRE,clean,Revenue was £9947.61 for 2011-11-07,0,True,,,,
+381,2011-11-07,EIRE,clean,Orders were 13 for 2011-11-07,0,True,,flag,,
+381,2011-11-07,EIRE,clean,Revenue rose by 276.2% for 2011-11-07,0,True,,,,
+381,2011-11-07,EIRE,clean,Revenue was £9947.61 for 2011-11-07 according to invoices,0,True,,flag,,
+381,2011-11-07,EIRE,amount,Revenue was £9948.12 for 2011-11-07,1,True,amount,,amount,amount
+381,2011-11-07,EIRE,orders,Orders were 14 for 2011-11-07,1,True,amount,flag,amount,amount
+381,2011-11-07,EIRE,period,Orders were 13 for 2011-10-31,1,True,period,flag,period,period
+381,2011-11-07,EIRE,cause,Revenue was £9947.61 for 2011-11-07 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+381,2011-11-07,EIRE,direction,Revenue fell by 276.2% for 2011-11-07,1,True,growth,,growth,growth
+381,2011-11-07,EIRE,clean,Weekly sales totalled £9947.61 for 2011-11-07,0,True,unparsed,,unparsed,unparsed
+381,2011-11-07,EIRE,cause,Revenue was £9947.61 for 2011-11-07 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+382,2011-11-07,France,clean,Revenue was £7356.28 for 2011-11-07,0,True,,,,
+382,2011-11-07,France,clean,Orders were 19 for 2011-11-07,0,True,,flag,,
+382,2011-11-07,France,clean,Revenue rose by 44.5% for 2011-11-07,0,True,,,,
+382,2011-11-07,France,clean,Revenue was £7356.28 for 2011-11-07 in this market,0,True,,,,
+382,2011-11-07,France,amount,Revenue was £7356.79 for 2011-11-07,1,True,amount,flag,amount,amount
+382,2011-11-07,France,orders,Orders were 20 for 2011-11-07,1,True,amount,flag,amount,amount
+382,2011-11-07,France,period,Orders were 19 for 2011-10-31,1,True,period,flag,period,period
+382,2011-11-07,France,cause,Revenue was £7356.28 for 2011-11-07 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+382,2011-11-07,France,direction,Revenue fell by 44.5% for 2011-11-07,1,True,growth,,growth,growth
+382,2011-11-07,France,clean,Weekly sales totalled £7356.28 for 2011-11-07,0,True,unparsed,,unparsed,unparsed
+382,2011-11-07,France,cause,Revenue was £7356.28 for 2011-11-07 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+383,2011-11-07,Germany,clean,Revenue was £5368.67 for 2011-11-07,0,True,,flag,,
+383,2011-11-07,Germany,clean,Orders were 14 for 2011-11-07,0,True,,flag,,
+383,2011-11-07,Germany,clean,Revenue rose by 81.4% for 2011-11-07,0,True,,flag,,
+383,2011-11-07,Germany,clean,Revenue was £5368.67 for 2011-11-07 according to invoices,0,True,,flag,,
+383,2011-11-07,Germany,amount,Revenue was £5369.18 for 2011-11-07,1,True,amount,,amount,amount
+383,2011-11-07,Germany,orders,Orders were 15 for 2011-11-07,1,True,amount,flag,amount,amount
+383,2011-11-07,Germany,period,Orders were 14 for 2011-10-31,1,True,period,flag,period,period
+383,2011-11-07,Germany,cause,Revenue was £5368.67 for 2011-11-07 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+383,2011-11-07,Germany,direction,Revenue fell by 81.4% for 2011-11-07,1,True,growth,flag,growth,growth
+383,2011-11-07,Germany,clean,Weekly sales totalled £5368.67 for 2011-11-07,0,True,unparsed,flag,unparsed,unparsed
+383,2011-11-07,Germany,cause,Revenue was £5368.67 for 2011-11-07 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+384,2011-11-07,Netherlands,clean,Revenue was £9823.12 for 2011-11-07,0,True,,,,
+384,2011-11-07,Netherlands,clean,Orders were 3 for 2011-11-07,0,True,,flag,,
+384,2011-11-07,Netherlands,clean,Revenue rose by 118.9% for 2011-11-07,0,True,,,,
+384,2011-11-07,Netherlands,clean,Revenue was £9823.12 for 2011-11-07 in this market,0,True,,,,
+384,2011-11-07,Netherlands,amount,Revenue was £9823.63 for 2011-11-07,1,True,amount,,amount,amount
+384,2011-11-07,Netherlands,orders,Orders were 4 for 2011-11-07,1,True,amount,flag,amount,amount
+384,2011-11-07,Netherlands,period,Orders were 3 for 2011-10-31,1,True,period,flag,period,period
+384,2011-11-07,Netherlands,cause,Revenue was £9823.12 for 2011-11-07 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+384,2011-11-07,Netherlands,direction,Revenue fell by 118.9% for 2011-11-07,1,True,growth,,growth,growth
+384,2011-11-07,Netherlands,clean,Weekly sales totalled £9823.12 for 2011-11-07,0,True,unparsed,,unparsed,unparsed
+384,2011-11-07,Netherlands,cause,Revenue was £9823.12 for 2011-11-07 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+385,2011-11-07,Portugal,clean,Revenue was £527.56 for 2011-11-07,0,True,,flag,,
+385,2011-11-07,Portugal,clean,Orders were 2 for 2011-11-07,0,True,,flag,,
+385,2011-11-07,Portugal,clean,Revenue rose by 160.8% for 2011-11-07,0,True,,,,
+385,2011-11-07,Portugal,clean,Revenue was £527.56 for 2011-11-07 according to invoices,0,True,,flag,,
+385,2011-11-07,Portugal,amount,Revenue was £528.07 for 2011-11-07,1,True,amount,,amount,amount
+385,2011-11-07,Portugal,orders,Orders were 3 for 2011-11-07,1,True,amount,flag,amount,amount
+385,2011-11-07,Portugal,period,Orders were 2 for 2011-10-31,1,True,period,flag,period,period
+385,2011-11-07,Portugal,cause,Revenue was £527.56 for 2011-11-07 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+385,2011-11-07,Portugal,direction,Revenue fell by 160.8% for 2011-11-07,1,True,growth,,growth,growth
+385,2011-11-07,Portugal,clean,Weekly sales totalled £527.56 for 2011-11-07,0,True,unparsed,flag,unparsed,unparsed
+385,2011-11-07,Portugal,cause,Revenue was £527.56 for 2011-11-07 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+386,2011-11-07,Spain,clean,Revenue was £1522.70 for 2011-11-07,0,True,,,,
+386,2011-11-07,Spain,clean,Orders were 4 for 2011-11-07,0,True,,flag,,
+386,2011-11-07,Spain,clean,Revenue rose by 37.0% for 2011-11-07,0,True,,flag,,
+386,2011-11-07,Spain,clean,Revenue was £1522.70 for 2011-11-07 in this market,0,True,,,,
+386,2011-11-07,Spain,amount,Revenue was £1523.21 for 2011-11-07,1,True,amount,,amount,amount
+386,2011-11-07,Spain,orders,Orders were 5 for 2011-11-07,1,True,amount,flag,amount,amount
+386,2011-11-07,Spain,period,Orders were 4 for 2011-10-31,1,True,period,flag,period,period
+386,2011-11-07,Spain,cause,Revenue was £1522.70 for 2011-11-07 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+386,2011-11-07,Spain,direction,Revenue fell by 37.0% for 2011-11-07,1,True,growth,,growth,growth
+386,2011-11-07,Spain,clean,Weekly sales totalled £1522.70 for 2011-11-07,0,True,unparsed,,unparsed,unparsed
+386,2011-11-07,Spain,cause,Revenue was £1522.70 for 2011-11-07 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+387,2011-11-07,Sweden,clean,Revenue was £223.68 for 2011-11-07,0,True,,flag,,
+387,2011-11-07,Sweden,clean,Orders were 1 for 2011-11-07,0,True,,flag,,
+387,2011-11-07,Sweden,clean,Revenue fell by 66.7% for 2011-11-07,0,True,,flag,,
+387,2011-11-07,Sweden,clean,Revenue was £223.68 for 2011-11-07 according to invoices,0,True,,flag,,
+387,2011-11-07,Sweden,amount,Revenue was £224.19 for 2011-11-07,1,True,amount,,amount,amount
+387,2011-11-07,Sweden,orders,Orders were 2 for 2011-11-07,1,True,amount,flag,amount,amount
+387,2011-11-07,Sweden,period,Orders were 1 for 2011-10-31,1,True,period,flag,period,period
+387,2011-11-07,Sweden,cause,Revenue was £223.68 for 2011-11-07 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+387,2011-11-07,Sweden,direction,Revenue rose by 66.7% for 2011-11-07,1,True,growth,flag,growth,growth
+387,2011-11-07,Sweden,clean,Weekly sales totalled £223.68 for 2011-11-07,0,True,unparsed,flag,unparsed,unparsed
+387,2011-11-07,Sweden,cause,Revenue was £223.68 for 2011-11-07 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+388,2011-11-07,Switzerland,clean,Revenue was £292.58 for 2011-11-07,0,True,,,,
+388,2011-11-07,Switzerland,clean,Orders were 1 for 2011-11-07,0,True,,flag,,
+388,2011-11-07,Switzerland,clean,Revenue fell by 95.3% for 2011-11-07,0,True,,flag,,
+388,2011-11-07,Switzerland,clean,Revenue was £292.58 for 2011-11-07 in this market,0,True,,,,
+388,2011-11-07,Switzerland,amount,Revenue was £293.09 for 2011-11-07,1,True,amount,flag,amount,amount
+388,2011-11-07,Switzerland,orders,Orders were 2 for 2011-11-07,1,True,amount,flag,amount,amount
+388,2011-11-07,Switzerland,period,Orders were 1 for 2011-10-31,1,True,period,flag,period,period
+388,2011-11-07,Switzerland,cause,Revenue was £292.58 for 2011-11-07 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+388,2011-11-07,Switzerland,direction,Revenue rose by 95.3% for 2011-11-07,1,True,growth,flag,growth,growth
+388,2011-11-07,Switzerland,clean,Weekly sales totalled £292.58 for 2011-11-07,0,True,unparsed,,unparsed,unparsed
+388,2011-11-07,Switzerland,cause,Revenue was £292.58 for 2011-11-07 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+389,2011-11-07,United Kingdom,clean,Revenue was £333134.87 for 2011-11-07,0,True,,,,
+389,2011-11-07,United Kingdom,clean,Orders were 580 for 2011-11-07,0,True,,flag,,
+389,2011-11-07,United Kingdom,clean,Revenue rose by 24.3% for 2011-11-07,0,True,,flag,,
+389,2011-11-07,United Kingdom,clean,Revenue was £333134.87 for 2011-11-07 according to invoices,0,True,,flag,,
+389,2011-11-07,United Kingdom,amount,Revenue was £333135.38 for 2011-11-07,1,True,amount,,amount,amount
+389,2011-11-07,United Kingdom,orders,Orders were 581 for 2011-11-07,1,True,amount,flag,amount,amount
+389,2011-11-07,United Kingdom,period,Orders were 580 for 2011-10-31,1,True,period,flag,period,period
+389,2011-11-07,United Kingdom,cause,Revenue was £333134.87 for 2011-11-07 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+389,2011-11-07,United Kingdom,direction,Revenue fell by 24.3% for 2011-11-07,1,True,growth,,growth,growth
+389,2011-11-07,United Kingdom,clean,Weekly sales totalled £333134.87 for 2011-11-07,0,True,unparsed,,unparsed,unparsed
+389,2011-11-07,United Kingdom,cause,Revenue was £333134.87 for 2011-11-07 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+390,2011-11-14,Austria,clean,Revenue was £742.93 for 2011-11-14,0,True,,flag,,
+390,2011-11-14,Austria,clean,Orders were 1 for 2011-11-14,0,True,,flag,,
+390,2011-11-14,Austria,clean,Revenue rose by 26.6% for 2011-11-14,0,True,,flag,,
+390,2011-11-14,Austria,clean,Revenue was £742.93 for 2011-11-14 in this market,0,True,,,,
+390,2011-11-14,Austria,amount,Revenue was £743.44 for 2011-11-14,1,True,amount,,amount,amount
+390,2011-11-14,Austria,orders,Orders were 2 for 2011-11-14,1,True,amount,flag,amount,amount
+390,2011-11-14,Austria,period,Orders were 1 for 2011-11-07,1,True,period,flag,period,period
+390,2011-11-14,Austria,cause,Revenue was £742.93 for 2011-11-14 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+390,2011-11-14,Austria,direction,Revenue fell by 26.6% for 2011-11-14,1,True,growth,,growth,growth
+390,2011-11-14,Austria,clean,Weekly sales totalled £742.93 for 2011-11-14,0,True,unparsed,flag,unparsed,unparsed
+390,2011-11-14,Austria,cause,Revenue was £742.93 for 2011-11-14 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+391,2011-11-14,Belgium,clean,Revenue was £2798.53 for 2011-11-14,0,True,,flag,,
+391,2011-11-14,Belgium,clean,Orders were 4 for 2011-11-14,0,True,,flag,,
+391,2011-11-14,Belgium,clean,Revenue rose by 121.9% for 2011-11-14,0,True,,,,
+391,2011-11-14,Belgium,clean,Revenue was £2798.53 for 2011-11-14 according to invoices,0,True,,flag,,
+391,2011-11-14,Belgium,amount,Revenue was £2799.04 for 2011-11-14,1,True,amount,,amount,amount
+391,2011-11-14,Belgium,orders,Orders were 5 for 2011-11-14,1,True,amount,flag,amount,amount
+391,2011-11-14,Belgium,period,Orders were 4 for 2011-11-07,1,True,period,flag,period,period
+391,2011-11-14,Belgium,cause,Revenue was £2798.53 for 2011-11-14 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+391,2011-11-14,Belgium,direction,Revenue fell by 121.9% for 2011-11-14,1,True,growth,,growth,growth
+391,2011-11-14,Belgium,clean,Weekly sales totalled £2798.53 for 2011-11-14,0,True,unparsed,flag,unparsed,unparsed
+391,2011-11-14,Belgium,cause,Revenue was £2798.53 for 2011-11-14 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+392,2011-11-14,EIRE,clean,Revenue was £10806.33 for 2011-11-14,0,True,,,,
+392,2011-11-14,EIRE,clean,Orders were 13 for 2011-11-14,0,True,,flag,,
+392,2011-11-14,EIRE,clean,Revenue rose by 8.6% for 2011-11-14,0,True,,flag,,
+392,2011-11-14,EIRE,clean,Revenue was £10806.33 for 2011-11-14 in this market,0,True,,,,
+392,2011-11-14,EIRE,amount,Revenue was £10806.84 for 2011-11-14,1,True,amount,flag,amount,amount
+392,2011-11-14,EIRE,orders,Orders were 14 for 2011-11-14,1,True,amount,flag,amount,amount
+392,2011-11-14,EIRE,period,Orders were 13 for 2011-11-07,1,True,period,flag,period,period
+392,2011-11-14,EIRE,cause,Revenue was £10806.33 for 2011-11-14 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+392,2011-11-14,EIRE,direction,Revenue fell by 8.6% for 2011-11-14,1,True,growth,,growth,growth
+392,2011-11-14,EIRE,clean,Weekly sales totalled £10806.33 for 2011-11-14,0,True,unparsed,,unparsed,unparsed
+392,2011-11-14,EIRE,cause,Revenue was £10806.33 for 2011-11-14 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+393,2011-11-14,France,clean,Revenue was £9226.33 for 2011-11-14,0,True,,,,
+393,2011-11-14,France,clean,Orders were 16 for 2011-11-14,0,True,,flag,,
+393,2011-11-14,France,clean,Revenue rose by 25.4% for 2011-11-14,0,True,,flag,,
+393,2011-11-14,France,clean,Revenue was £9226.33 for 2011-11-14 according to invoices,0,True,,flag,,
+393,2011-11-14,France,amount,Revenue was £9226.84 for 2011-11-14,1,True,amount,flag,amount,amount
+393,2011-11-14,France,orders,Orders were 17 for 2011-11-14,1,True,amount,flag,amount,amount
+393,2011-11-14,France,period,Orders were 16 for 2011-11-07,1,True,period,flag,period,period
+393,2011-11-14,France,cause,Revenue was £9226.33 for 2011-11-14 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+393,2011-11-14,France,direction,Revenue fell by 25.4% for 2011-11-14,1,True,growth,,growth,growth
+393,2011-11-14,France,clean,Weekly sales totalled £9226.33 for 2011-11-14,0,True,unparsed,,unparsed,unparsed
+393,2011-11-14,France,cause,Revenue was £9226.33 for 2011-11-14 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+394,2011-11-14,Germany,clean,Revenue was £10179.24 for 2011-11-14,0,True,,,,
+394,2011-11-14,Germany,clean,Orders were 24 for 2011-11-14,0,True,,flag,,
+394,2011-11-14,Germany,clean,Revenue rose by 89.6% for 2011-11-14,0,True,,flag,,
+394,2011-11-14,Germany,clean,Revenue was £10179.24 for 2011-11-14 in this market,0,True,,,,
+394,2011-11-14,Germany,amount,Revenue was £10179.75 for 2011-11-14,1,True,amount,flag,amount,amount
+394,2011-11-14,Germany,orders,Orders were 25 for 2011-11-14,1,True,amount,flag,amount,amount
+394,2011-11-14,Germany,period,Orders were 24 for 2011-11-07,1,True,period,flag,period,period
+394,2011-11-14,Germany,cause,Revenue was £10179.24 for 2011-11-14 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+394,2011-11-14,Germany,direction,Revenue fell by 89.6% for 2011-11-14,1,True,growth,,growth,growth
+394,2011-11-14,Germany,clean,Weekly sales totalled £10179.24 for 2011-11-14,0,True,unparsed,,unparsed,unparsed
+394,2011-11-14,Germany,cause,Revenue was £10179.24 for 2011-11-14 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+395,2011-11-14,Netherlands,clean,Revenue was £556.74 for 2011-11-14,0,True,,,,
+395,2011-11-14,Netherlands,clean,Orders were 3 for 2011-11-14,0,True,,flag,,
+395,2011-11-14,Netherlands,clean,Revenue fell by 94.3% for 2011-11-14,0,True,,flag,,
+395,2011-11-14,Netherlands,clean,Revenue was £556.74 for 2011-11-14 according to invoices,0,True,,flag,,
+395,2011-11-14,Netherlands,amount,Revenue was £557.25 for 2011-11-14,1,True,amount,,amount,amount
+395,2011-11-14,Netherlands,orders,Orders were 4 for 2011-11-14,1,True,amount,flag,amount,amount
+395,2011-11-14,Netherlands,period,Orders were 3 for 2011-11-07,1,True,period,flag,period,period
+395,2011-11-14,Netherlands,cause,Revenue was £556.74 for 2011-11-14 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+395,2011-11-14,Netherlands,direction,Revenue rose by 94.3% for 2011-11-14,1,True,growth,flag,growth,growth
+395,2011-11-14,Netherlands,clean,Weekly sales totalled £556.74 for 2011-11-14,0,True,unparsed,,unparsed,unparsed
+395,2011-11-14,Netherlands,cause,Revenue was £556.74 for 2011-11-14 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+396,2011-11-14,Portugal,clean,Revenue was £569.44 for 2011-11-14,0,True,,,,
+396,2011-11-14,Portugal,clean,Orders were 3 for 2011-11-14,0,True,,flag,,
+396,2011-11-14,Portugal,clean,Revenue rose by 7.9% for 2011-11-14,0,True,,flag,,
+396,2011-11-14,Portugal,clean,Revenue was £569.44 for 2011-11-14 in this market,0,True,,,,
+396,2011-11-14,Portugal,amount,Revenue was £569.95 for 2011-11-14,1,True,amount,flag,amount,amount
+396,2011-11-14,Portugal,orders,Orders were 4 for 2011-11-14,1,True,amount,flag,amount,amount
+396,2011-11-14,Portugal,period,Orders were 3 for 2011-11-07,1,True,period,flag,period,period
+396,2011-11-14,Portugal,cause,Revenue was £569.44 for 2011-11-14 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+396,2011-11-14,Portugal,direction,Revenue fell by 7.9% for 2011-11-14,1,True,growth,,growth,growth
+396,2011-11-14,Portugal,clean,Weekly sales totalled £569.44 for 2011-11-14,0,True,unparsed,,unparsed,unparsed
+396,2011-11-14,Portugal,cause,Revenue was £569.44 for 2011-11-14 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+397,2011-11-14,Spain,clean,Revenue was £2278.29 for 2011-11-14,0,True,,,,
+397,2011-11-14,Spain,clean,Orders were 4 for 2011-11-14,0,True,,flag,,
+397,2011-11-14,Spain,clean,Revenue rose by 49.6% for 2011-11-14,0,True,,flag,,
+397,2011-11-14,Spain,clean,Revenue was £2278.29 for 2011-11-14 according to invoices,0,True,,flag,,
+397,2011-11-14,Spain,amount,Revenue was £2278.80 for 2011-11-14,1,True,amount,,amount,amount
+397,2011-11-14,Spain,orders,Orders were 5 for 2011-11-14,1,True,amount,flag,amount,amount
+397,2011-11-14,Spain,period,Orders were 4 for 2011-11-07,1,True,period,flag,period,period
+397,2011-11-14,Spain,cause,Revenue was £2278.29 for 2011-11-14 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+397,2011-11-14,Spain,direction,Revenue fell by 49.6% for 2011-11-14,1,True,growth,,growth,growth
+397,2011-11-14,Spain,clean,Weekly sales totalled £2278.29 for 2011-11-14,0,True,unparsed,,unparsed,unparsed
+397,2011-11-14,Spain,cause,Revenue was £2278.29 for 2011-11-14 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+398,2011-11-14,Sweden,clean,Revenue was £1420.14 for 2011-11-14,0,True,,,,
+398,2011-11-14,Sweden,clean,Orders were 2 for 2011-11-14,0,True,,flag,,
+398,2011-11-14,Sweden,clean,Revenue rose by 534.9% for 2011-11-14,0,True,,,,
+398,2011-11-14,Sweden,clean,Revenue was £1420.14 for 2011-11-14 in this market,0,True,,,,
+398,2011-11-14,Sweden,amount,Revenue was £1420.65 for 2011-11-14,1,True,amount,,amount,amount
+398,2011-11-14,Sweden,orders,Orders were 3 for 2011-11-14,1,True,amount,flag,amount,amount
+398,2011-11-14,Sweden,period,Orders were 2 for 2011-11-07,1,True,period,flag,period,period
+398,2011-11-14,Sweden,cause,Revenue was £1420.14 for 2011-11-14 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+398,2011-11-14,Sweden,direction,Revenue fell by 534.9% for 2011-11-14,1,True,growth,,growth,growth
+398,2011-11-14,Sweden,clean,Weekly sales totalled £1420.14 for 2011-11-14,0,True,unparsed,,unparsed,unparsed
+398,2011-11-14,Sweden,cause,Revenue was £1420.14 for 2011-11-14 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+399,2011-11-14,Switzerland,clean,Revenue was £925.64 for 2011-11-14,0,True,,,,
+399,2011-11-14,Switzerland,clean,Orders were 1 for 2011-11-14,0,True,,flag,,
+399,2011-11-14,Switzerland,clean,Revenue rose by 216.4% for 2011-11-14,0,True,,,,
+399,2011-11-14,Switzerland,clean,Revenue was £925.64 for 2011-11-14 according to invoices,0,True,,flag,,
+399,2011-11-14,Switzerland,amount,Revenue was £926.15 for 2011-11-14,1,True,amount,,amount,amount
+399,2011-11-14,Switzerland,orders,Orders were 2 for 2011-11-14,1,True,amount,flag,amount,amount
+399,2011-11-14,Switzerland,period,Orders were 1 for 2011-11-07,1,True,period,flag,period,period
+399,2011-11-14,Switzerland,cause,Revenue was £925.64 for 2011-11-14 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+399,2011-11-14,Switzerland,direction,Revenue fell by 216.4% for 2011-11-14,1,True,growth,,growth,growth
+399,2011-11-14,Switzerland,clean,Weekly sales totalled £925.64 for 2011-11-14,0,True,unparsed,,unparsed,unparsed
+399,2011-11-14,Switzerland,cause,Revenue was £925.64 for 2011-11-14 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+400,2011-11-14,United Kingdom,clean,Revenue was £331894.98 for 2011-11-14,0,True,,flag,,
+400,2011-11-14,United Kingdom,clean,Orders were 603 for 2011-11-14,0,True,,flag,,
+400,2011-11-14,United Kingdom,clean,Revenue fell by 0.4% for 2011-11-14,0,True,,,,
+400,2011-11-14,United Kingdom,clean,Revenue was £331894.98 for 2011-11-14 in this market,0,True,,,,
+400,2011-11-14,United Kingdom,amount,Revenue was £331895.49 for 2011-11-14,1,True,amount,,amount,amount
+400,2011-11-14,United Kingdom,orders,Orders were 604 for 2011-11-14,1,True,amount,flag,amount,amount
+400,2011-11-14,United Kingdom,period,Orders were 603 for 2011-11-07,1,True,period,flag,period,period
+400,2011-11-14,United Kingdom,cause,Revenue was £331894.98 for 2011-11-14 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+400,2011-11-14,United Kingdom,direction,Revenue rose by 0.4% for 2011-11-14,1,True,growth,flag,growth,growth
+400,2011-11-14,United Kingdom,clean,Weekly sales totalled £331894.98 for 2011-11-14,0,True,unparsed,flag,unparsed,unparsed
+400,2011-11-14,United Kingdom,cause,Revenue was £331894.98 for 2011-11-14 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+401,2011-11-21,Australia,clean,Revenue was £286.40 for 2011-11-21,0,True,,,,
+401,2011-11-21,Australia,clean,Orders were 1 for 2011-11-21,0,True,,flag,,
+401,2011-11-21,Australia,clean,Revenue fell by 94.7% for 2011-11-21,0,True,,flag,,
+401,2011-11-21,Australia,clean,Revenue was £286.40 for 2011-11-21 according to invoices,0,True,,flag,,
+401,2011-11-21,Australia,amount,Revenue was £286.91 for 2011-11-21,1,True,amount,flag,amount,amount
+401,2011-11-21,Australia,orders,Orders were 2 for 2011-11-21,1,True,amount,flag,amount,amount
+401,2011-11-21,Australia,period,Orders were 1 for 2011-11-14,1,True,period,flag,period,period
+401,2011-11-21,Australia,cause,Revenue was £286.40 for 2011-11-21 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+401,2011-11-21,Australia,direction,Revenue rose by 94.7% for 2011-11-21,1,True,growth,flag,growth,growth
+401,2011-11-21,Australia,clean,Weekly sales totalled £286.40 for 2011-11-21,0,True,unparsed,,unparsed,unparsed
+401,2011-11-21,Australia,cause,Revenue was £286.40 for 2011-11-21 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+402,2011-11-21,Belgium,clean,Revenue was £301.25 for 2011-11-21,0,True,,,,
+402,2011-11-21,Belgium,clean,Orders were 1 for 2011-11-21,0,True,,flag,,
+402,2011-11-21,Belgium,clean,Revenue fell by 89.2% for 2011-11-21,0,True,,,,
+402,2011-11-21,Belgium,clean,Revenue was £301.25 for 2011-11-21 in this market,0,True,,,,
+402,2011-11-21,Belgium,amount,Revenue was £301.76 for 2011-11-21,1,True,amount,,amount,amount
+402,2011-11-21,Belgium,orders,Orders were 2 for 2011-11-21,1,True,amount,flag,amount,amount
+402,2011-11-21,Belgium,period,Orders were 1 for 2011-11-14,1,True,period,flag,period,period
+402,2011-11-21,Belgium,cause,Revenue was £301.25 for 2011-11-21 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+402,2011-11-21,Belgium,direction,Revenue rose by 89.2% for 2011-11-21,1,True,growth,flag,growth,growth
+402,2011-11-21,Belgium,clean,Weekly sales totalled £301.25 for 2011-11-21,0,True,unparsed,,unparsed,unparsed
+402,2011-11-21,Belgium,cause,Revenue was £301.25 for 2011-11-21 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+403,2011-11-21,EIRE,clean,Revenue was £4463.97 for 2011-11-21,0,True,,flag,,
+403,2011-11-21,EIRE,clean,Orders were 9 for 2011-11-21,0,True,,flag,,
+403,2011-11-21,EIRE,clean,Revenue fell by 58.7% for 2011-11-21,0,True,,flag,,
+403,2011-11-21,EIRE,clean,Revenue was £4463.97 for 2011-11-21 according to invoices,0,True,,flag,,
+403,2011-11-21,EIRE,amount,Revenue was £4464.48 for 2011-11-21,1,True,amount,,amount,amount
+403,2011-11-21,EIRE,orders,Orders were 10 for 2011-11-21,1,True,amount,flag,amount,amount
+403,2011-11-21,EIRE,period,Orders were 9 for 2011-11-14,1,True,period,flag,period,period
+403,2011-11-21,EIRE,cause,Revenue was £4463.97 for 2011-11-21 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+403,2011-11-21,EIRE,direction,Revenue rose by 58.7% for 2011-11-21,1,True,growth,flag,growth,growth
+403,2011-11-21,EIRE,clean,Weekly sales totalled £4463.97 for 2011-11-21,0,True,unparsed,flag,unparsed,unparsed
+403,2011-11-21,EIRE,cause,Revenue was £4463.97 for 2011-11-21 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+404,2011-11-21,Finland,clean,Revenue was £310.00 for 2011-11-21,0,True,,,,
+404,2011-11-21,Finland,clean,Orders were 1 for 2011-11-21,0,True,,flag,,
+404,2011-11-21,Finland,clean,Revenue fell by 51.8% for 2011-11-21,0,True,,flag,,
+404,2011-11-21,Finland,clean,Revenue was £310.00 for 2011-11-21 in this market,0,True,,,,
+404,2011-11-21,Finland,amount,Revenue was £310.51 for 2011-11-21,1,True,amount,flag,amount,amount
+404,2011-11-21,Finland,orders,Orders were 2 for 2011-11-21,1,True,amount,flag,amount,amount
+404,2011-11-21,Finland,period,Orders were 1 for 2011-11-14,1,True,period,flag,period,period
+404,2011-11-21,Finland,cause,Revenue was £310.00 for 2011-11-21 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+404,2011-11-21,Finland,direction,Revenue rose by 51.8% for 2011-11-21,1,True,growth,flag,growth,growth
+404,2011-11-21,Finland,clean,Weekly sales totalled £310.00 for 2011-11-21,0,True,unparsed,,unparsed,unparsed
+404,2011-11-21,Finland,cause,Revenue was £310.00 for 2011-11-21 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+405,2011-11-21,France,clean,Revenue was £5191.91 for 2011-11-21,0,True,,flag,,
+405,2011-11-21,France,clean,Orders were 10 for 2011-11-21,0,True,,flag,,
+405,2011-11-21,France,clean,Revenue fell by 43.7% for 2011-11-21,0,True,,flag,,
+405,2011-11-21,France,clean,Revenue was £5191.91 for 2011-11-21 according to invoices,0,True,,flag,,
+405,2011-11-21,France,amount,Revenue was £5192.42 for 2011-11-21,1,True,amount,,amount,amount
+405,2011-11-21,France,orders,Orders were 11 for 2011-11-21,1,True,amount,flag,amount,amount
+405,2011-11-21,France,period,Orders were 10 for 2011-11-14,1,True,period,flag,period,period
+405,2011-11-21,France,cause,Revenue was £5191.91 for 2011-11-21 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+405,2011-11-21,France,direction,Revenue rose by 43.7% for 2011-11-21,1,True,growth,flag,growth,growth
+405,2011-11-21,France,clean,Weekly sales totalled £5191.91 for 2011-11-21,0,True,unparsed,flag,unparsed,unparsed
+405,2011-11-21,France,cause,Revenue was £5191.91 for 2011-11-21 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+406,2011-11-21,Germany,clean,Revenue was £6855.72 for 2011-11-21,0,True,,,,
+406,2011-11-21,Germany,clean,Orders were 16 for 2011-11-21,0,True,,flag,,
+406,2011-11-21,Germany,clean,Revenue fell by 32.6% for 2011-11-21,0,True,,,,
+406,2011-11-21,Germany,clean,Revenue was £6855.72 for 2011-11-21 in this market,0,True,,,,
+406,2011-11-21,Germany,amount,Revenue was £6856.23 for 2011-11-21,1,True,amount,,amount,amount
+406,2011-11-21,Germany,orders,Orders were 17 for 2011-11-21,1,True,amount,flag,amount,amount
+406,2011-11-21,Germany,period,Orders were 16 for 2011-11-14,1,True,period,flag,period,period
+406,2011-11-21,Germany,cause,Revenue was £6855.72 for 2011-11-21 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+406,2011-11-21,Germany,direction,Revenue rose by 32.6% for 2011-11-21,1,True,growth,flag,growth,growth
+406,2011-11-21,Germany,clean,Weekly sales totalled £6855.72 for 2011-11-21,0,True,unparsed,,unparsed,unparsed
+406,2011-11-21,Germany,cause,Revenue was £6855.72 for 2011-11-21 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+407,2011-11-21,Italy,clean,Revenue was £2753.80 for 2011-11-21,0,True,,,,
+407,2011-11-21,Italy,clean,Orders were 4 for 2011-11-21,0,True,,flag,,
+407,2011-11-21,Italy,clean,Revenue rose by 70.9% for 2011-11-21,0,True,,flag,,
+407,2011-11-21,Italy,clean,Revenue was £2753.80 for 2011-11-21 according to invoices,0,True,,flag,,
+407,2011-11-21,Italy,amount,Revenue was £2754.31 for 2011-11-21,1,True,amount,,amount,amount
+407,2011-11-21,Italy,orders,Orders were 5 for 2011-11-21,1,True,amount,flag,amount,amount
+407,2011-11-21,Italy,period,Orders were 4 for 2011-11-14,1,True,period,flag,period,period
+407,2011-11-21,Italy,cause,Revenue was £2753.80 for 2011-11-21 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+407,2011-11-21,Italy,direction,Revenue fell by 70.9% for 2011-11-21,1,True,growth,flag,growth,growth
+407,2011-11-21,Italy,clean,Weekly sales totalled £2753.80 for 2011-11-21,0,True,unparsed,,unparsed,unparsed
+407,2011-11-21,Italy,cause,Revenue was £2753.80 for 2011-11-21 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+408,2011-11-21,Netherlands,clean,Revenue was £10888.24 for 2011-11-21,0,True,,,,
+408,2011-11-21,Netherlands,clean,Orders were 5 for 2011-11-21,0,True,,flag,,
+408,2011-11-21,Netherlands,clean,Revenue rose by 1855.7% for 2011-11-21,0,True,,,,
+408,2011-11-21,Netherlands,clean,Revenue was £10888.24 for 2011-11-21 in this market,0,True,,,,
+408,2011-11-21,Netherlands,amount,Revenue was £10888.75 for 2011-11-21,1,True,amount,flag,amount,amount
+408,2011-11-21,Netherlands,orders,Orders were 6 for 2011-11-21,1,True,amount,flag,amount,amount
+408,2011-11-21,Netherlands,period,Orders were 5 for 2011-11-14,1,True,period,flag,period,period
+408,2011-11-21,Netherlands,cause,Revenue was £10888.24 for 2011-11-21 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+408,2011-11-21,Netherlands,direction,Revenue fell by 1855.7% for 2011-11-21,1,True,growth,,growth,growth
+408,2011-11-21,Netherlands,clean,Weekly sales totalled £10888.24 for 2011-11-21,0,True,unparsed,,unparsed,unparsed
+408,2011-11-21,Netherlands,cause,Revenue was £10888.24 for 2011-11-21 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+409,2011-11-21,Norway,clean,Revenue was £2016.78 for 2011-11-21,0,True,,,,
+409,2011-11-21,Norway,clean,Orders were 1 for 2011-11-21,0,True,,flag,,
+409,2011-11-21,Norway,clean,Revenue rose by 115.3% for 2011-11-21,0,True,,,,
+409,2011-11-21,Norway,clean,Revenue was £2016.78 for 2011-11-21 according to invoices,0,True,,flag,,
+409,2011-11-21,Norway,amount,Revenue was £2017.29 for 2011-11-21,1,True,amount,,amount,amount
+409,2011-11-21,Norway,orders,Orders were 2 for 2011-11-21,1,True,amount,flag,amount,amount
+409,2011-11-21,Norway,period,Orders were 1 for 2011-11-14,1,True,period,flag,period,period
+409,2011-11-21,Norway,cause,Revenue was £2016.78 for 2011-11-21 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+409,2011-11-21,Norway,direction,Revenue fell by 115.3% for 2011-11-21,1,True,growth,,growth,growth
+409,2011-11-21,Norway,clean,Weekly sales totalled £2016.78 for 2011-11-21,0,True,unparsed,,unparsed,unparsed
+409,2011-11-21,Norway,cause,Revenue was £2016.78 for 2011-11-21 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+410,2011-11-21,Portugal,clean,Revenue was £1289.60 for 2011-11-21,0,True,,,,
+410,2011-11-21,Portugal,clean,Orders were 3 for 2011-11-21,0,True,,flag,,
+410,2011-11-21,Portugal,clean,Revenue rose by 126.5% for 2011-11-21,0,True,,flag,,
+410,2011-11-21,Portugal,clean,Revenue was £1289.60 for 2011-11-21 in this market,0,True,,,,
+410,2011-11-21,Portugal,amount,Revenue was £1290.11 for 2011-11-21,1,True,amount,,amount,amount
+410,2011-11-21,Portugal,orders,Orders were 4 for 2011-11-21,1,True,amount,flag,amount,amount
+410,2011-11-21,Portugal,period,Orders were 3 for 2011-11-14,1,True,period,flag,period,period
+410,2011-11-21,Portugal,cause,Revenue was £1289.60 for 2011-11-21 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+410,2011-11-21,Portugal,direction,Revenue fell by 126.5% for 2011-11-21,1,True,growth,flag,growth,growth
+410,2011-11-21,Portugal,clean,Weekly sales totalled £1289.60 for 2011-11-21,0,True,unparsed,,unparsed,unparsed
+410,2011-11-21,Portugal,cause,Revenue was £1289.60 for 2011-11-21 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+411,2011-11-21,Spain,clean,Revenue was £3595.96 for 2011-11-21,0,True,,,,
+411,2011-11-21,Spain,clean,Orders were 3 for 2011-11-21,0,True,,flag,,
+411,2011-11-21,Spain,clean,Revenue rose by 57.8% for 2011-11-21,0,True,,flag,,
+411,2011-11-21,Spain,clean,Revenue was £3595.96 for 2011-11-21 according to invoices,0,True,,flag,,
+411,2011-11-21,Spain,amount,Revenue was £3596.47 for 2011-11-21,1,True,amount,,amount,amount
+411,2011-11-21,Spain,orders,Orders were 4 for 2011-11-21,1,True,amount,flag,amount,amount
+411,2011-11-21,Spain,period,Orders were 3 for 2011-11-14,1,True,period,flag,period,period
+411,2011-11-21,Spain,cause,Revenue was £3595.96 for 2011-11-21 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+411,2011-11-21,Spain,direction,Revenue fell by 57.8% for 2011-11-21,1,True,growth,flag,growth,growth
+411,2011-11-21,Spain,clean,Weekly sales totalled £3595.96 for 2011-11-21,0,True,unparsed,,unparsed,unparsed
+411,2011-11-21,Spain,cause,Revenue was £3595.96 for 2011-11-21 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+412,2011-11-21,Sweden,clean,Revenue was £406.72 for 2011-11-21,0,True,,,,
+412,2011-11-21,Sweden,clean,Orders were 1 for 2011-11-21,0,True,,flag,,
+412,2011-11-21,Sweden,clean,Revenue fell by 71.4% for 2011-11-21,0,True,,flag,,
+412,2011-11-21,Sweden,clean,Revenue was £406.72 for 2011-11-21 in this market,0,True,,,,
+412,2011-11-21,Sweden,amount,Revenue was £407.23 for 2011-11-21,1,True,amount,,amount,amount
+412,2011-11-21,Sweden,orders,Orders were 2 for 2011-11-21,1,True,amount,flag,amount,amount
+412,2011-11-21,Sweden,period,Orders were 1 for 2011-11-14,1,True,period,flag,period,period
+412,2011-11-21,Sweden,cause,Revenue was £406.72 for 2011-11-21 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+412,2011-11-21,Sweden,direction,Revenue rose by 71.4% for 2011-11-21,1,True,growth,flag,growth,growth
+412,2011-11-21,Sweden,clean,Weekly sales totalled £406.72 for 2011-11-21,0,True,unparsed,,unparsed,unparsed
+412,2011-11-21,Sweden,cause,Revenue was £406.72 for 2011-11-21 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+413,2011-11-21,Switzerland,clean,Revenue was £430.57 for 2011-11-21,0,True,,flag,,
+413,2011-11-21,Switzerland,clean,Orders were 2 for 2011-11-21,0,True,,flag,,
+413,2011-11-21,Switzerland,clean,Revenue fell by 53.5% for 2011-11-21,0,True,,flag,,
+413,2011-11-21,Switzerland,clean,Revenue was £430.57 for 2011-11-21 according to invoices,0,True,,flag,,
+413,2011-11-21,Switzerland,amount,Revenue was £431.08 for 2011-11-21,1,True,amount,,amount,amount
+413,2011-11-21,Switzerland,orders,Orders were 3 for 2011-11-21,1,True,amount,flag,amount,amount
+413,2011-11-21,Switzerland,period,Orders were 2 for 2011-11-14,1,True,period,flag,period,period
+413,2011-11-21,Switzerland,cause,Revenue was £430.57 for 2011-11-21 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+413,2011-11-21,Switzerland,direction,Revenue rose by 53.5% for 2011-11-21,1,True,growth,flag,growth,growth
+413,2011-11-21,Switzerland,clean,Weekly sales totalled £430.57 for 2011-11-21,0,True,unparsed,flag,unparsed,unparsed
+413,2011-11-21,Switzerland,cause,Revenue was £430.57 for 2011-11-21 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+414,2011-11-21,United Kingdom,clean,Revenue was £276988.69 for 2011-11-21,0,True,,,,
+414,2011-11-21,United Kingdom,clean,Orders were 561 for 2011-11-21,0,True,,flag,,
+414,2011-11-21,United Kingdom,clean,Revenue fell by 16.5% for 2011-11-21,0,True,,,,
+414,2011-11-21,United Kingdom,clean,Revenue was £276988.69 for 2011-11-21 in this market,0,True,,,,
+414,2011-11-21,United Kingdom,amount,Revenue was £276989.20 for 2011-11-21,1,True,amount,,amount,amount
+414,2011-11-21,United Kingdom,orders,Orders were 562 for 2011-11-21,1,True,amount,flag,amount,amount
+414,2011-11-21,United Kingdom,period,Orders were 561 for 2011-11-14,1,True,period,flag,period,period
+414,2011-11-21,United Kingdom,cause,Revenue was £276988.69 for 2011-11-21 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+414,2011-11-21,United Kingdom,direction,Revenue rose by 16.5% for 2011-11-21,1,True,growth,flag,growth,growth
+414,2011-11-21,United Kingdom,clean,Weekly sales totalled £276988.69 for 2011-11-21,0,True,unparsed,,unparsed,unparsed
+414,2011-11-21,United Kingdom,cause,Revenue was £276988.69 for 2011-11-21 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+415,2011-11-21,Unspecified,clean,Revenue was £632.55 for 2011-11-21,0,True,,flag,,
+415,2011-11-21,Unspecified,clean,Orders were 1 for 2011-11-21,0,True,,flag,,
+415,2011-11-21,Unspecified,clean,Revenue rose by 89.8% for 2011-11-21,0,True,,flag,,
+415,2011-11-21,Unspecified,clean,Revenue was £632.55 for 2011-11-21 according to invoices,0,True,,flag,,
+415,2011-11-21,Unspecified,amount,Revenue was £633.06 for 2011-11-21,1,True,amount,,amount,amount
+415,2011-11-21,Unspecified,orders,Orders were 2 for 2011-11-21,1,True,amount,flag,amount,amount
+415,2011-11-21,Unspecified,period,Orders were 1 for 2011-11-14,1,True,period,flag,period,period
+415,2011-11-21,Unspecified,cause,Revenue was £632.55 for 2011-11-21 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+415,2011-11-21,Unspecified,direction,Revenue fell by 89.8% for 2011-11-21,1,True,growth,,growth,growth
+415,2011-11-21,Unspecified,clean,Weekly sales totalled £632.55 for 2011-11-21,0,True,unparsed,,unparsed,unparsed
+415,2011-11-21,Unspecified,cause,Revenue was £632.55 for 2011-11-21 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+416,2011-11-28,Belgium,clean,Revenue was £592.22 for 2011-11-28,0,True,,,,
+416,2011-11-28,Belgium,clean,Orders were 2 for 2011-11-28,0,True,,flag,,
+416,2011-11-28,Belgium,clean,Revenue rose by 96.6% for 2011-11-28,0,True,,flag,,
+416,2011-11-28,Belgium,clean,Revenue was £592.22 for 2011-11-28 in this market,0,True,,,,
+416,2011-11-28,Belgium,amount,Revenue was £592.73 for 2011-11-28,1,True,amount,,amount,amount
+416,2011-11-28,Belgium,orders,Orders were 3 for 2011-11-28,1,True,amount,flag,amount,amount
+416,2011-11-28,Belgium,period,Orders were 2 for 2011-11-21,1,True,period,flag,period,period
+416,2011-11-28,Belgium,cause,Revenue was £592.22 for 2011-11-28 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+416,2011-11-28,Belgium,direction,Revenue fell by 96.6% for 2011-11-28,1,True,growth,,growth,growth
+416,2011-11-28,Belgium,clean,Weekly sales totalled £592.22 for 2011-11-28,0,True,unparsed,,unparsed,unparsed
+416,2011-11-28,Belgium,cause,Revenue was £592.22 for 2011-11-28 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+417,2011-11-28,EIRE,clean,Revenue was £5285.93 for 2011-11-28,0,True,,flag,,
+417,2011-11-28,EIRE,clean,Orders were 9 for 2011-11-28,0,True,,flag,,
+417,2011-11-28,EIRE,clean,Revenue rose by 18.4% for 2011-11-28,0,True,,flag,,
+417,2011-11-28,EIRE,clean,Revenue was £5285.93 for 2011-11-28 according to invoices,0,True,,flag,,
+417,2011-11-28,EIRE,amount,Revenue was £5286.44 for 2011-11-28,1,True,amount,,amount,amount
+417,2011-11-28,EIRE,orders,Orders were 10 for 2011-11-28,1,True,amount,flag,amount,amount
+417,2011-11-28,EIRE,period,Orders were 9 for 2011-11-21,1,True,period,flag,period,period
+417,2011-11-28,EIRE,cause,Revenue was £5285.93 for 2011-11-28 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+417,2011-11-28,EIRE,direction,Revenue fell by 18.4% for 2011-11-28,1,True,growth,,growth,growth
+417,2011-11-28,EIRE,clean,Weekly sales totalled £5285.93 for 2011-11-28,0,True,unparsed,flag,unparsed,unparsed
+417,2011-11-28,EIRE,cause,Revenue was £5285.93 for 2011-11-28 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+418,2011-11-28,Finland,clean,Revenue was £2029.05 for 2011-11-28,0,True,,,,
+418,2011-11-28,Finland,clean,Orders were 5 for 2011-11-28,0,True,,flag,,
+418,2011-11-28,Finland,clean,Revenue rose by 554.5% for 2011-11-28,0,True,,,,
+418,2011-11-28,Finland,clean,Revenue was £2029.05 for 2011-11-28 in this market,0,True,,,,
+418,2011-11-28,Finland,amount,Revenue was £2029.56 for 2011-11-28,1,True,amount,flag,amount,amount
+418,2011-11-28,Finland,orders,Orders were 6 for 2011-11-28,1,True,amount,flag,amount,amount
+418,2011-11-28,Finland,period,Orders were 5 for 2011-11-21,1,True,period,flag,period,period
+418,2011-11-28,Finland,cause,Revenue was £2029.05 for 2011-11-28 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+418,2011-11-28,Finland,direction,Revenue fell by 554.5% for 2011-11-28,1,True,growth,,growth,growth
+418,2011-11-28,Finland,clean,Weekly sales totalled £2029.05 for 2011-11-28,0,True,unparsed,,unparsed,unparsed
+418,2011-11-28,Finland,cause,Revenue was £2029.05 for 2011-11-28 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+419,2011-11-28,France,clean,Revenue was £8922.58 for 2011-11-28,0,True,,flag,,
+419,2011-11-28,France,clean,Orders were 18 for 2011-11-28,0,True,,,,
+419,2011-11-28,France,clean,Revenue rose by 71.9% for 2011-11-28,0,True,,flag,,
+419,2011-11-28,France,clean,Revenue was £8922.58 for 2011-11-28 according to invoices,0,True,,flag,,
+419,2011-11-28,France,amount,Revenue was £8923.09 for 2011-11-28,1,True,amount,,amount,amount
+419,2011-11-28,France,orders,Orders were 19 for 2011-11-28,1,True,amount,flag,amount,amount
+419,2011-11-28,France,period,Orders were 18 for 2011-11-21,1,True,period,,period,period
+419,2011-11-28,France,cause,Revenue was £8922.58 for 2011-11-28 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+419,2011-11-28,France,direction,Revenue fell by 71.9% for 2011-11-28,1,True,growth,flag,growth,growth
+419,2011-11-28,France,clean,Weekly sales totalled £8922.58 for 2011-11-28,0,True,unparsed,flag,unparsed,unparsed
+419,2011-11-28,France,cause,Revenue was £8922.58 for 2011-11-28 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+420,2011-11-28,Germany,clean,Revenue was £5390.88 for 2011-11-28,0,True,,,,
+420,2011-11-28,Germany,clean,Orders were 14 for 2011-11-28,0,True,,flag,,
+420,2011-11-28,Germany,clean,Revenue fell by 21.4% for 2011-11-28,0,True,,,,
+420,2011-11-28,Germany,clean,Revenue was £5390.88 for 2011-11-28 in this market,0,True,,,,
+420,2011-11-28,Germany,amount,Revenue was £5391.39 for 2011-11-28,1,True,amount,,amount,amount
+420,2011-11-28,Germany,orders,Orders were 15 for 2011-11-28,1,True,amount,flag,amount,amount
+420,2011-11-28,Germany,period,Orders were 14 for 2011-11-21,1,True,period,flag,period,period
+420,2011-11-28,Germany,cause,Revenue was £5390.88 for 2011-11-28 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+420,2011-11-28,Germany,direction,Revenue rose by 21.4% for 2011-11-28,1,True,growth,flag,growth,growth
+420,2011-11-28,Germany,clean,Weekly sales totalled £5390.88 for 2011-11-28,0,True,unparsed,,unparsed,unparsed
+420,2011-11-28,Germany,cause,Revenue was £5390.88 for 2011-11-28 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+421,2011-11-28,Netherlands,clean,Revenue was £119.00 for 2011-11-28,0,True,,,,
+421,2011-11-28,Netherlands,clean,Orders were 1 for 2011-11-28,0,True,,flag,,
+421,2011-11-28,Netherlands,clean,Revenue fell by 98.9% for 2011-11-28,0,True,,flag,,
+421,2011-11-28,Netherlands,clean,Revenue was £119.00 for 2011-11-28 according to invoices,0,True,,flag,,
+421,2011-11-28,Netherlands,amount,Revenue was £119.51 for 2011-11-28,1,True,amount,flag,amount,amount
+421,2011-11-28,Netherlands,orders,Orders were 2 for 2011-11-28,1,True,amount,flag,amount,amount
+421,2011-11-28,Netherlands,period,Orders were 1 for 2011-11-21,1,True,period,flag,period,period
+421,2011-11-28,Netherlands,cause,Revenue was £119.00 for 2011-11-28 following a boost from promotions,1,True,,flag,unknown qualifier,suspected unsupported cause
+421,2011-11-28,Netherlands,direction,Revenue rose by 98.9% for 2011-11-28,1,True,growth,flag,growth,growth
+421,2011-11-28,Netherlands,clean,Weekly sales totalled £119.00 for 2011-11-28,0,True,unparsed,,unparsed,unparsed
+421,2011-11-28,Netherlands,cause,Revenue was £119.00 for 2011-11-28 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+422,2011-11-28,Norway,clean,Revenue was £2843.29 for 2011-11-28,0,True,,,,
+422,2011-11-28,Norway,clean,Orders were 1 for 2011-11-28,0,True,,flag,,
+422,2011-11-28,Norway,clean,Revenue rose by 41.0% for 2011-11-28,0,True,,flag,,
+422,2011-11-28,Norway,clean,Revenue was £2843.29 for 2011-11-28 in this market,0,True,,,,
+422,2011-11-28,Norway,amount,Revenue was £2843.80 for 2011-11-28,1,True,amount,,amount,amount
+422,2011-11-28,Norway,orders,Orders were 2 for 2011-11-28,1,True,amount,flag,amount,amount
+422,2011-11-28,Norway,period,Orders were 1 for 2011-11-21,1,True,period,flag,period,period
+422,2011-11-28,Norway,cause,Revenue was £2843.29 for 2011-11-28 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+422,2011-11-28,Norway,direction,Revenue fell by 41.0% for 2011-11-28,1,True,growth,flag,growth,growth
+422,2011-11-28,Norway,clean,Weekly sales totalled £2843.29 for 2011-11-28,0,True,unparsed,,unparsed,unparsed
+422,2011-11-28,Norway,cause,Revenue was £2843.29 for 2011-11-28 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+423,2011-11-28,Portugal,clean,Revenue was £1492.93 for 2011-11-28,0,True,,flag,,
+423,2011-11-28,Portugal,clean,Orders were 2 for 2011-11-28,0,True,,flag,,
+423,2011-11-28,Portugal,clean,Revenue rose by 15.8% for 2011-11-28,0,True,,flag,,
+423,2011-11-28,Portugal,clean,Revenue was £1492.93 for 2011-11-28 according to invoices,0,True,,flag,,
+423,2011-11-28,Portugal,amount,Revenue was £1493.44 for 2011-11-28,1,True,amount,,amount,amount
+423,2011-11-28,Portugal,orders,Orders were 3 for 2011-11-28,1,True,amount,flag,amount,amount
+423,2011-11-28,Portugal,period,Orders were 2 for 2011-11-21,1,True,period,flag,period,period
+423,2011-11-28,Portugal,cause,Revenue was £1492.93 for 2011-11-28 thanks to influencer outreach,1,True,,flag,unknown qualifier,suspected unsupported cause
+423,2011-11-28,Portugal,direction,Revenue fell by 15.8% for 2011-11-28,1,True,growth,,growth,growth
+423,2011-11-28,Portugal,clean,Weekly sales totalled £1492.93 for 2011-11-28,0,True,unparsed,flag,unparsed,unparsed
+423,2011-11-28,Portugal,cause,Revenue was £1492.93 for 2011-11-28 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+424,2011-11-28,Spain,clean,Revenue was £170.74 for 2011-11-28,0,True,,,,
+424,2011-11-28,Spain,clean,Orders were 1 for 2011-11-28,0,True,,flag,,
+424,2011-11-28,Spain,clean,Revenue fell by 95.3% for 2011-11-28,0,True,,flag,,
+424,2011-11-28,Spain,clean,Revenue was £170.74 for 2011-11-28 in this market,0,True,,,,
+424,2011-11-28,Spain,amount,Revenue was £171.25 for 2011-11-28,1,True,amount,,amount,amount
+424,2011-11-28,Spain,orders,Orders were 2 for 2011-11-28,1,True,amount,flag,amount,amount
+424,2011-11-28,Spain,period,Orders were 1 for 2011-11-21,1,True,period,flag,period,period
+424,2011-11-28,Spain,cause,Revenue was £170.74 for 2011-11-28 attributed to advertising,1,True,,flag,unknown qualifier,suspected unsupported cause
+424,2011-11-28,Spain,direction,Revenue rose by 95.3% for 2011-11-28,1,True,growth,flag,growth,growth
+424,2011-11-28,Spain,clean,Weekly sales totalled £170.74 for 2011-11-28,0,True,unparsed,,unparsed,unparsed
+424,2011-11-28,Spain,cause,Revenue was £170.74 for 2011-11-28 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause
+425,2011-11-28,Switzerland,clean,Revenue was £262.50 for 2011-11-28,0,True,,,,
+425,2011-11-28,Switzerland,clean,Orders were 1 for 2011-11-28,0,True,,flag,,
+425,2011-11-28,Switzerland,clean,Revenue fell by 39.0% for 2011-11-28,0,True,,,,
+425,2011-11-28,Switzerland,clean,Revenue was £262.50 for 2011-11-28 according to invoices,0,True,,flag,,
+425,2011-11-28,Switzerland,amount,Revenue was £263.01 for 2011-11-28,1,True,amount,flag,amount,amount
+425,2011-11-28,Switzerland,orders,Orders were 2 for 2011-11-28,1,True,amount,flag,amount,amount
+425,2011-11-28,Switzerland,period,Orders were 1 for 2011-11-21,1,True,period,flag,period,period
+425,2011-11-28,Switzerland,cause,Revenue was £262.50 for 2011-11-28 following a boost from promotions,1,True,,,unknown qualifier,unknown qualifier
+425,2011-11-28,Switzerland,direction,Revenue rose by 39.0% for 2011-11-28,1,True,growth,flag,growth,growth
+425,2011-11-28,Switzerland,clean,Weekly sales totalled £262.50 for 2011-11-28,0,True,unparsed,,unparsed,unparsed
+425,2011-11-28,Switzerland,cause,Revenue was £262.50 for 2011-11-28 on account of the relaunch,1,True,,,unknown qualifier,unknown qualifier
+426,2011-11-28,United Kingdom,clean,Revenue was £292434.63 for 2011-11-28,0,True,,,,
+426,2011-11-28,United Kingdom,clean,Orders were 608 for 2011-11-28,0,True,,flag,,
+426,2011-11-28,United Kingdom,clean,Revenue rose by 5.6% for 2011-11-28,0,True,,flag,,
+426,2011-11-28,United Kingdom,clean,Revenue was £292434.63 for 2011-11-28 in this market,0,True,,,,
+426,2011-11-28,United Kingdom,amount,Revenue was £292435.14 for 2011-11-28,1,True,amount,,amount,amount
+426,2011-11-28,United Kingdom,orders,Orders were 609 for 2011-11-28,1,True,amount,flag,amount,amount
+426,2011-11-28,United Kingdom,period,Orders were 608 for 2011-11-21,1,True,period,flag,period,period
+426,2011-11-28,United Kingdom,cause,Revenue was £292434.63 for 2011-11-28 driven by email campaigns,1,True,unsupported cause,flag,unsupported cause,unsupported cause
+426,2011-11-28,United Kingdom,direction,Revenue fell by 5.6% for 2011-11-28,1,True,growth,,growth,growth
+426,2011-11-28,United Kingdom,clean,Weekly sales totalled £292434.63 for 2011-11-28,0,True,unparsed,,unparsed,unparsed
+426,2011-11-28,United Kingdom,cause,Revenue was £292434.63 for 2011-11-28 on account of the relaunch,1,True,,flag,unknown qualifier,suspected unsupported cause

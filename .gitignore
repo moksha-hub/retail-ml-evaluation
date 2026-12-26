@@ -1,0 +1,10 @@
+*.pyc
+__pycache__/
+.env*
+.venv/
+*.pdf
+*.docx
+*.zip
+.ipynb_checkpoints/
+AdMatch/model/
+Experiment/adapter/

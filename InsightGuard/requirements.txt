@@ -1,0 +1,7 @@
+pandas==2.2.3
+numpy>=1.26,<3
+scikit-learn==1.5.2
+streamlit==1.56.0
+pytest>=8
+duckdb==1.5.3
+openpyxl>=3.1

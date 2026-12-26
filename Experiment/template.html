@@ -1,0 +1,47 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Retail ML | Experiment notebook</title>
+<style>
+body{background:#f3f3ed;color:#182e2c;font:16px/1.5 system-ui;margin:auto;max-width:1060px;padding:4vw}header{display:flex;justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid #abb8ae;padding-bottom:20px;align-items:center}b,small{font: bold 12px monospace;letter-spacing:1.3px;text-transform:uppercase}button,select,input{border:1px solid #839992;border-radius:6px;padding:10px;font:inherit;background:transparent;color:inherit}button{cursor:pointer}button.active{background:#153f39;color:white}h1{font:normal clamp(35px,5vw,62px)/1.09 Georgia;letter-spacing:-1.6px;margin:36px 0 12px}p{max-width:780px;color:#425850}section{overflow:auto;background:white;border-radius:10px;margin:18px 0}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;font-variant-numeric:tabular-nums}td,th{padding:15px;border-bottom:1px solid #e2e6e2}th{white-space:nowrap;background:#e0e9e2}i{display:block;background:#14816c;height:5px;border-radius:5px;margin-top:5px}h2{margin-top:36px;font:28px Georgia}.err{color:#a83b19}[hidden]{display:none!important}label{display:inline-block;margin:4px 8px 4px 0}input[type=number]{width:72px}#count{margin-left:10px}footer{font-size:13px;color:#54655d}
+</style>
+<header><b>Retail ML &nbsp; / &nbsp; Experiment notebook</b><nav><button onclick="show(0)">01 AdMatch</button> <button onclick="show(1)">02 InsightGuard</button> <button onclick="show(2)">03 Generated claims</button></nav></header>
+<h1 id="heading"></h1><p id="summary"></p><label>Assumed CPU cost per hour ($) <input id="price" type="number" min="0" step=".1" value="1" oninput="scores()"></label> <label>GPU cost per hour ($) <input id="gpu" type="number" min="0" step=".1" value="1" oninput="scores()"></label>
+<section><table id="results"></table></section><footer id="notes"></footer>
+<h2>Inspect the decisions</h2><label>Model <select id="method" onchange="inspect()"></select></label><label><input type=checkbox checked id="errors" onchange="inspect()"> Errors only</label><input type=search id="search" placeholder="Filter examples" oninput="inspect()" aria-label="Filter examples"><span id="count"></span>
+<section><table id="cases"></table></section><button onclick="more()">Show 25 more</button>
+<script>
+const data=DATA_HERE,$=id=>document.getElementById(id),pct=n=>(100*n).toFixed(1)+'%',esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+let index,limit
+function show(n){
+index=n;
+for(const id of ['method','price','gpu','errors']) $(id).parentElement.hidden=n===2||(id==='gpu'&&n===1);
+$('search').value='';
+document.querySelectorAll('nav button').forEach((b,j)=>b.classList.toggle('active',j===n))
+if(n===2){
+const rows=data[2].rows, total=f=>rows.filter(f).length
+$('heading').textContent='Can Qwen calculate sales growth?'
+$('summary').textContent='The untuned model received two weekly sales totals for each of '+rows.length+' market weeks. An independent calculation checks the percentage and direction. Unresolved answers need manual review.'
+$('results').innerHTML='<tr><th>Reference<th>Claims<th>Sent to review<th>Passed'+['matches','wrong magnitude','wrong direction','unresolved'].map(k=>'<tr><td>'+k+'<td>'+total(r=>r.reference===k)+'<td>'+total(r=>r.reference===k&&r.flags)+'<td>'+total(r=>r.reference===k&&!r.flags)).join('')
+$('notes').textContent='This test covers one constrained prompt. The audit scores arithmetic against the supplied week. Four answers omitted the date. The final column uses SQL totals instead.'
+inspect();return}
+$('heading').textContent=n?'Can a report pass review?':'Which products belong in search?'
+$('summary').textContent=n?'1,573 controlled claims from real invoice totals. Strict rules caught all 858 injected errors and flagged 143 valid claims. Adding a classifier changed no review decisions.':'4,200 held-out shopping pairs. Compare Qwen before and after QLoRA against three CPU models. Inspect the errors before deciding whether to automate placement.'
+$('method').innerHTML=Object.keys(data[n].metrics).map(k=>'<option>'+esc(k)+'</option>').join('')
+$('method').selectedIndex=n?2:4;$('search').value='';scores();inspect()}
+function scores(){
+let out='<tr><th>Method<th>Precision<th>Recall<th>F1<th>CPU p95 (ms)<th>Sec / 1k<th>Est. $ / 1M'
+for(const [k,m] of Object.entries(data[index].metrics)){
+let r=m.report[index?'1':'macro avg']
+out+='<tr><td>'+esc(k)+'<td>'+pct(r.precision)+'<td>'+pct(r.recall)+'<td>'+pct(r['f1-score'])+'<i style="width:'+pct(r['f1-score'])+'"></i><td>'+(m.p95_ms?.toFixed(3)??'—')+'<td>'+m.seconds_per_1k.toFixed(3)+'<td>'+(Math.max(0,+$(m.p95_ms?'price':'gpu').value)*m.seconds_per_1k/3.6).toFixed(4)}
+$('results').innerHTML=out;$('notes').textContent=(index?'Positive class = faulty claim. Review counts as flagged.':'Macro averages across exact (e), substitute (s), complement (c) and irrelevant (i).')+' Qwen uses batch throughput on GPU (24 per batch). CPU timings use single requests. Cost uses the specified hourly rates, with no idle time, training, hosting overhead or review labor.'}
+function inspect(reset=true){
+if(reset)limit=25
+if(index===2){
+const filtered=data[2].rows.filter(r=>Object.values(r).join(' ').toLowerCase().includes($('search').value.toLowerCase()))
+$('count').textContent=filtered.length+' matches'
+$('cases').innerHTML='<tr><th>Market<th>Week<th>True change<th>Model output<th>Audit<th>Checker<th>SQL correction'+filtered.slice(0,limit).map(r=>'<tr>'+[r.market,r.week_start,r.growth+'%',r.claim,r.reference,r.flags||'pass',r.corrected].map(t=>'<td>'+esc(t)).join('')).join('')
+return}
+let m=$('method').value,q=$('search').value.toLowerCase()
+let rows=data[index].rows.map(x=>index?[x.market,x.text,x.kind,x[m]||'pass',!!x[m]!==!!Number(x.error)]:[x.query,x.title,x.label,x[m],x.label!==x[m]]).filter(x=>(!$('errors').checked||x[4])&&x.slice(0,4).join(' ').toLowerCase().includes(q))
+$('count').textContent=rows.length+' matches'
+$('cases').innerHTML=(index?'<tr><th>Market<th>Claim<th>Reference<th>Decision':'<tr><th>Query<th>Product<th>Reference<th>Prediction')+rows.slice(0,limit).map(x=>'<tr>'+x.slice(0,4).map((s,i)=>'<td class="'+(i===3&&x[4]?'err':'')+'">'+esc(s)).join('')).join('')}
+function more(){limit+=25;inspect(false)}show(0)
+</script></html>
