@@ -28,7 +28,8 @@ Train the BERT checkpoint first. For another environment, run these commands fro
 
 ~~~sh
 python -m pip install -r requirements.txt
-python train.py`npython -m streamlit run app.py
+python train.py
+python -m streamlit run app.py
 ~~~
 
 For a fresh training run, execute the following in a copy of the folder. Training downloads the source files and replaces the checkpoint. Evaluation regenerates the blank review sheet, so save completed reviews separately.
